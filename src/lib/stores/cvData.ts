@@ -1,4 +1,5 @@
 import { writable } from 'svelte/store';
+import { ansiraExperience } from '$lib/config/cvConfig';
 
 // Type definitions
 interface PersonalInfo {
@@ -68,6 +69,7 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 		summary: 'Full-Stack & Mobile Developer with 5+ years of experience leveraging AI-powered tools (Cursor, GitHub Copilot, AWS Bedrock) to build digital products that increase user adoption by 98%, reduce process times by 96.5%, and drive measurable business growth. Skilled in handling SQL/NoSQL databases and cloud services, combining user insight with AI-augmented development to enable faster delivery, smarter collaboration, and impactful results through modern technologies and workflows.',
 		skills: 'AI/ML Development (RAG, MCP, LangChain, OpenAI API, AWS Bedrock), AI Tools (Cursor, GitHub Copilot, Tabnine), Ruby on Rails/Python (secure API development), React JS/React Native (responsive UIs), AWS S3/DynamoDB/API Gateway (scalable cloud architectures), Docker/Terraform (containerized deployments & IaC), RSpec (test coverage >85%), Figma/Adobe XD (user-centered design), Agile/Scrum/Shape Up/Kanban (on-time delivery of 15+ partner integrations).',
 			experience: [
+			ansiraExperience.EN,
 			{
 				title: 'Full Stack Mobile Developer',
 				company: 'HANU FIT',
@@ -102,18 +104,6 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 					'Built React + Redux components with heuristic-driven star/review system and prefilled phrases, increased conversions by ~22%.',
 					'Redesigned UI/UX in Adobe XD and implemented in React Native, increased adoption from 30% to 72% of users.',
 					'Applied Agile and Scrum methodologies, enabling the team to coordinate effectively and improve project delivery speed by ~30% while increasing overall productivity.'
-				]
-			},
-			{
-				title: 'Volunteer Translator',
-				company: 'freeCodeCamp',
-				period: '11/2020 - 12/2021',
-				location: 'Volunteer - Remote',
-				description: '',
-				achievements: [
-					'Translated technical documentation and tutorials',
-					'Helped make coding education accessible to Spanish speakers',
-					'Contributed to open-source educational content'
 				]
 			}
 		],
@@ -186,6 +176,7 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 		summary: 'Desarrollador Full-Stack y Móvil con más de 5 años de experiencia que aprovecha herramientas potenciadas por IA (Cursor, GitHub Copilot, AWS Bedrock) para crear productos digitales que aumentan la adopción de usuarios en un 98%, reducen los tiempos de proceso en un 96.5% y generan un crecimiento empresarial medible. Experto en el manejo de bases de datos SQL/NoSQL y servicios en la nube, combinando la comprensión del usuario con el desarrollo aumentado por IA para permitir entregas más rápidas, colaboración más inteligente y resultados impactantes a través de tecnologías y flujos de trabajo modernos.',
 		skills: 'Desarrollo con IA/ML (RAG, MCP, LangChain, OpenAI API, AWS Bedrock), Herramientas de IA (Cursor, GitHub Copilot, Tabnine), Ruby on Rails/Python (desarrollo de APIs seguras), React JS/React Native (interfaces de usuario responsivas), AWS S3/DynamoDB/API Gateway (arquitecturas en la nube escalables), Docker/Terraform (despliegues en contenedores e IaC), RSpec (cobertura de pruebas >85%), Figma/Adobe XD (diseño centrado en el usuario), Agile/Scrum/Shape Up/Kanban (entrega puntual de más de 15 integraciones con socios).',
 		experience: [
+			ansiraExperience.ES,
 			{
 				title: 'Desarrollador Full Stack Móvil',
 				company: 'HANU FIT',
@@ -220,18 +211,6 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 					'Construí componentes React + Redux con un sistema de estrellas/reseñas basado en heurísticas y frases prellenadas, incrementando las conversiones en ~22%.',
 					'Rediseñé la UI/UX en Adobe XD y la implementé en React Native, aumentando la adopción del 30% al 72% de los usuarios.',
 					'Apliqué metodologías Agile y Scrum, habilitando al equipo a coordinarse eficazmente y mejorando la velocidad de entrega del proyecto en ~30% mientras aumentaba la productividad.'
-				]
-			},
-			{
-				title: 'Traductor Voluntario',
-				company: 'freeCodeCamp',
-				period: '11/2020 - 12/2021',
-				location: 'Voluntario - Remoto',
-				description: '',
-				achievements: [
-					'Traduje documentación técnica y tutoriales',
-					'Ayudé a hacer la educación de programación accesible para hispanohablantes',
-					'Contribuí a contenido educativo de código abierto'
 				]
 			}
 		],

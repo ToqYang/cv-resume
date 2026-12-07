@@ -102,6 +102,9 @@ import { getCvConfig } from '$lib/config/cvConfig';
 						<div class="job-location">{job.location}</div>
 					</div>
 				</div>
+				{#if 'description' in job && job.description}
+				<p class="summary-text">{job.description}</p>
+				{/if}
 				{#if job.achievements}
 				<ul class="achievements-list">
 					{#each job.achievements as achievement}

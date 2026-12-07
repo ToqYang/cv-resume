@@ -1,3 +1,30 @@
+export const ansiraExperience = {
+	EN: {
+		title: "Sr. Full Stack Engineer",
+		company: "Ansira · Full-time",
+		period: "Apr 2026 - Oct 2026 · 7 mos",
+		location: "Missouri, United States · Remote",
+		description: "Developed AI-powered marketing solutions to help brands and local partners improve marketing strategies and streamline campaign execution.",
+		achievements: [
+			"Enhanced AI-driven marketing recommendations using GCP, Vertex AI, Gemini, LLMs, and data encoding.",
+			"Streamlined AI-powered recommendation delivery through AWS Lambda, configurable data transformations, and an interactive wizard.",
+			"Improved platform reliability through 524+ unit tests, AI-assisted development with Claude Code, and E2E testing with QA."
+		]
+	},
+	ES: {
+		title: "Ingeniero Full Stack Sr.",
+		company: "Ansira · Tiempo completo",
+		period: "Abr 2026 - Oct 2026 · 7 meses",
+		location: "Misuri, Estados Unidos · Remoto",
+		description: "Desarrollé soluciones de marketing con IA para ayudar a marcas y socios locales a mejorar sus estrategias de marketing y agilizar la ejecución de campañas.",
+		achievements: [
+			"Mejoré las recomendaciones de marketing basadas en IA con GCP, Vertex AI, Gemini, modelos de lenguaje de gran tamaño (LLM) y codificación de datos.",
+			"Agilicé la entrega de recomendaciones generadas con IA mediante AWS Lambda, transformaciones de datos configurables y un asistente interactivo.",
+			"Mejoré la fiabilidad de la plataforma con más de 524 pruebas unitarias, desarrollo asistido por IA con Claude Code y pruebas de extremo a extremo (E2E) con el equipo de QA."
+		]
+	}
+};
+
 // CV page configuration with comprehensive content structure
 export const cvConfig = {
 	EN: {
@@ -46,16 +73,17 @@ export const cvConfig = {
 				title: "Experience",
 				description: "Professional work experience",
 				items: [
+					ansiraExperience.EN,
 					{
 						title: "Sr. Software Engineer",
-						company: "The Data Culture",
-						period: "Nov 2024 - Present",
+						company: "The Data Culture · Full-time",
+						period: "Nov 2024 - Mar 2026 · 1 yr 5 mos",
 						location: "Allen, Texas, United States · Remote",
+						description: "I successfully transformed the client platform by implementing innovative features that greatly improved user experience and security.",
 						achievements: [
-							"Launch internal social network (posts, experiences, badges), improve teacher-student engagement, ~30% DAU.",
-							"Integrate a virtual coin payment system with BBVA, implement lifecycle APIs and 4+ coin models, resulting in coin payments being used in over 80% of transactions.",
-							"Develop gamification features with 5+ reusable endpoints, boosting user engagement and retention.",
-							"Reduce Amazon-related security incidents from 3 to 0 by removing all tracked credentials and applying AWS Well-Architected controls, improving compliance and user trust."
+							"Integrated a virtual coin payment system, leading to its adoption in over 80% of transactions.",
+							"Developed gamification features with 5+ reusable endpoints, boosting user engagement and retention.",
+							"Enhanced platform security by eliminating all tracked sensitive files, ensuring compliance and user trust."
 						]
 					},
 					{
@@ -89,15 +117,6 @@ export const cvConfig = {
 							"Built React + Redux components with heuristic-driven star/review system and prefilled phrases, increased conversions by ~22%.",
 							"Redesigned UI/UX in Adobe XD and implemented in React Native, increased adoption from 30% to 72% of users.",
 							"Applied Agile and Scrum methodologies, enabling the team to coordinate effectively and improve project delivery speed by ~30% while increasing overall productivity."
-						]
-					},
-					{
-						title: "Volunteer Translator",
-						company: "freeCodeCamp",
-						period: "11/2020 - 12/2021",
-						location: "Remote",
-						achievements: [
-							"Facilitate a clear and concise textual language exchange for millions of Spanish-speaking people by translating articles and official curriculum related to careers such as Python, Front End (HTML, CSS, React, Javascript)."
 						]
 					}
 				]
@@ -217,16 +236,17 @@ export const cvConfig = {
 				title: "Experiencia",
 				description: "Experiencia laboral profesional",
 				items: [
+					ansiraExperience.ES,
 					{
-						title: "Sr. Software Engineer",
-						company: "The Data Culture",
-						period: "Nov 2024 - Presente",
+						title: "Ingeniero sénior de software",
+						company: "The Data Culture · Tiempo completo",
+						period: "Nov 2024 - Mar 2026 · 1 año y 5 meses",
 						location: "Allen, Texas, Estados Unidos · Remoto",
+						description: "Transformé la plataforma del cliente al implementar funciones innovadoras que mejoraron considerablemente la experiencia de usuario y la seguridad.",
 						achievements: [
-							"Transformé exitosamente la plataforma del cliente implementando características innovadoras que mejoraron significativamente la experiencia del usuario y la seguridad.",
-							"Integré un sistema de pago con monedas virtuales, logrando su adopción en más del 80% de las transacciones.",
-							"Desarrollé características de gamificación con más de 5 endpoints reutilizables, aumentando el compromiso y retención de usuarios.",
-							"Mejoré la seguridad de la plataforma eliminando todos los archivos sensibles rastreados, asegurando cumplimiento y confianza del usuario."
+							"Integré un sistema de pago con monedas virtuales que se utilizó en más del 80 % de las transacciones.",
+							"Desarrollé funciones de gamificación con 5 o más endpoints reutilizables, lo que aumentó la participación y la retención de usuarios.",
+							"Reforcé la seguridad de la plataforma al eliminar todos los archivos sensibles bajo control de versiones, garantizando el cumplimiento y preservando la confianza de los usuarios."
 						]
 					},
 					{
@@ -262,15 +282,6 @@ export const cvConfig = {
 							"Desarrollé e integré componentes React JS con Redux Toolkit y React DOM para mejorar la funcionalidad de marca y la experiencia del usuario.",
 							"Utilicé metodologías Agile y Scrum para mejorar la velocidad de entrega del proyecto y la productividad del equipo.",
 							"Diseño y desarrollo de UI y UX (Adobe XD) Desarrollo de aplicaciones (React Native) para plataformas IOS y Android."
-						]
-					},
-					{
-						title: "Traductor Voluntario",
-						company: "freeCodeCamp",
-						period: "11/2020 - 12/2021",
-						location: "Remoto",
-						achievements: [
-							"Facilité un intercambio de lenguaje textual claro y conciso para millones de personas de habla hispana traduciendo artículos y currículo oficial relacionado con carreras como Python, Front End (HTML, CSS, React, Javascript)."
 						]
 					}
 				]
