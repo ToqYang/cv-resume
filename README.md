@@ -282,7 +282,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - [Svelte](https://svelte.dev/) - The amazing reactive framework
 - [SvelteKit](https://kit.svelte.dev/) - The full-stack framework for Svelte
-- [html2pdf.js](https://github.com/eKoopmans/html2pdf.js) - PDF generation library
+- Browser print dialog - Print or save the CV as a PDF
 - [Inter Font](https://rsms.me/inter/) - Beautiful typography
 - [Google Fonts](https://fonts.google.com/) - Web font delivery
 

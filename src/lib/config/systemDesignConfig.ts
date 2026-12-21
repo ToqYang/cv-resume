@@ -65,27 +65,27 @@ interface SystemDesignConfig {
 export const systemDesignConfig: Record<string, SystemDesignConfig> = {
 	EN: {
 		hero: {
-			title: "System Design Expertise",
+			title: "System Design",
 			subtitle: "Scalable Architecture Solutions",
-			description: "Specialized in designing and implementing robust, scalable system architectures that handle millions of users and complex business requirements."
+			description: "I design and deliver web, mobile, and AI systems on AWS and Google Cloud, from API and data design through production."
 		},
 		expertise: {
 			title: "Areas of Expertise",
 			description: "Comprehensive system design experience across multiple domains and technologies.",
 			architecture: {
-				title: "Architecture Design",
-				description: "Designing scalable system architectures that handle millions of users, high availability requirements, and complex business logic with microservices and event-driven patterns.",
-				skills: ["Microservices Architecture", "Event-Driven Systems", "API Design & Development", "Database Design & Optimization"]
+				title: "Architecture & Integration",
+				description: "I design APIs and data models that make it easier to onboard partners and evolve features. At HANU FIT, this work helped support 15+ partner integrations and 20,000+ monthly active users.",
+				skills: ["API Design", "Data Modeling", "Modular Monoliths", "Event-Driven Systems"]
 			},
 			performance: {
 				title: "Performance Optimization",
-				description: "Optimizing system performance through advanced caching strategies, database optimization, and efficient algorithms to ensure sub-second response times.",
-				skills: ["Caching Strategies (Redis, Memcached)", "Database Indexing & Query Optimization", "Load Balancing & Auto-scaling", "CDN Implementation"]
+				description: "I optimize the parts users and teams wait for. At Symplifica, a Rails benefits generation pipeline reduced turnaround from 3–5 days to about 1 hour.",
+				skills: ["Query & Join Optimization", "Workflow Automation", "Performance Measurement"]
 			},
 			reliability: {
 				title: "Reliability & Security",
-				description: "Building fault-tolerant systems with comprehensive security measures, disaster recovery strategies, and 99.9% uptime guarantees.",
-				skills: ["Fault Tolerance & Circuit Breakers", "Data Encryption & Security", "Backup & Recovery Systems", "Monitoring & Alerting"]
+				description: "I strengthen release quality with test coverage and safer source control. At Ansira, I helped improve reliability with 524+ unit tests and end-to-end QA validation.",
+				skills: ["Unit & End-to-End Testing", "CI/CD", "Secrets Management"]
 			}
 		},
 		process: {
@@ -126,27 +126,27 @@ export const systemDesignConfig: Record<string, SystemDesignConfig> = {
 	},
 	ES: {
 		hero: {
-			title: "Experiencia en Diseño de Sistemas",
+			title: "Diseño de Sistemas",
 			subtitle: "Soluciones de Arquitectura Escalable",
-			description: "Especializado en diseñar e implementar arquitecturas de sistemas robustas y escalables que manejan millones de usuarios y requisitos empresariales complejos."
+			description: "Diseño y llevo a producción sistemas web, móviles y de IA en AWS y Google Cloud, desde el diseño de APIs y datos hasta el despliegue."
 		},
 		expertise: {
 			title: "Áreas de Experiencia",
 			description: "Experiencia integral en diseño de sistemas en múltiples dominios y tecnologías.",
 			architecture: {
-				title: "Diseño de Arquitectura",
-				description: "Diseñando arquitecturas de sistemas escalables que manejan millones de usuarios, requisitos de alta disponibilidad y lógica empresarial compleja con microservicios y patrones dirigidos por eventos.",
-				skills: ["Arquitectura de Microservicios", "Sistemas Dirigidos por Eventos", "Diseño y Desarrollo de API", "Diseño y Optimización de Base de Datos"]
+				title: "Arquitectura e Integración",
+				description: "Diseño APIs y modelos de datos para facilitar la incorporación de socios y la evolución del producto. En HANU FIT, este trabajo ayudó a respaldar más de 15 integraciones y a atender a más de 20.000 usuarios activos mensuales.",
+				skills: ["Diseño de APIs", "Modelado de Datos", "Monolitos Modulares", "Sistemas Orientados a Eventos"]
 			},
 			performance: {
 				title: "Optimización de Rendimiento",
-				description: "Optimizando el rendimiento del sistema a través de estrategias avanzadas de caché, optimización de base de datos y algoritmos eficientes para garantizar tiempos de respuesta de menos de un segundo.",
-				skills: ["Estrategias de Caché (Redis, Memcached)", "Indexación y Optimización de Consultas de Base de Datos", "Balanceo de Carga y Auto-escalado", "Implementación de CDN"]
+				description: "Optimizo los procesos que generan esperas para usuarios y equipos. En Symplifica, un flujo de generación de beneficios en Rails redujo el plazo de 3–5 días a aproximadamente 1 hora.",
+				skills: ["Optimización de Consultas y Joins", "Automatización de Flujos", "Medición de Rendimiento"]
 			},
 			reliability: {
-				title: "Confiabilidad y Seguridad",
-				description: "Construyendo sistemas tolerantes a fallas con medidas de seguridad integrales, estrategias de recuperación ante desastres y garantías de 99.9% de tiempo de actividad.",
-				skills: ["Tolerancia a Fallas y Circuit Breakers", "Encriptación y Seguridad de Datos", "Sistemas de Respaldo y Recuperación", "Monitoreo y Alertas"]
+				title: "Fiabilidad y Seguridad",
+				description: "Mejoro la calidad de las entregas con pruebas y prácticas más seguras de control de versiones. En Ansira, contribuí a mejorar la fiabilidad con más de 524 pruebas unitarias y validación de extremo a extremo con QA.",
+				skills: ["Pruebas Unitarias y de Extremo a Extremo", "CI/CD", "Gestión de Secretos"]
 			}
 		},
 		process: {

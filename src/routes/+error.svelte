@@ -3,7 +3,7 @@
 	import MetaTags from '$lib/components/SEO/MetaTags.svelte';
 	import BottomNav from '$lib/components/BottomNav.svelte';
 
-	$: status = $page.error?.status || 404;
+	$: status = $page.status;
 	$: message = $page.error?.message || 'Page not found';
 </script>
 
@@ -190,10 +190,6 @@
 			width: 100%;
 			max-width: 280px;
 		}
-
-		.link-grid {
-			grid-template-columns: 1fr 1fr;
-		}
 	}
 
 	@media (max-width: 480px) {
@@ -203,19 +199,6 @@
 
 		.error-title {
 			font-size: 1.75rem;
-		}
-
-		.link-grid {
-			grid-template-columns: 1fr;
-		}
-
-		.quick-link {
-			padding: 1.25rem 1rem;
-		}
-
-		.quick-link svg {
-			width: 2rem;
-			height: 2rem;
 		}
 	}
 </style>

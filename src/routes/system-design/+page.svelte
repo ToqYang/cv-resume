@@ -10,8 +10,8 @@
 </script>
 
 <svelte:head>
-	<title>System Design - Santiago Toquica Yanguas</title>
-	<meta name="description" content="System design expert specializing in scalable architectures, distributed systems, and microservices" />
+	<title>{config.hero.title} - Santiago Toquica Yanguas</title>
+	<meta name="description" content={config.hero.description} />
 </svelte:head>
 
 <div class="container">

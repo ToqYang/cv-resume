@@ -5,24 +5,18 @@
 	const en = {
 		title: 'Cover Letter',
 		greeting: 'Dear Hiring Manager,',
-		body: `I'm a results-driven full‑stack and mobile engineer who leverages AI to ship reliable products that move key metrics. I specialize in building secure, AI-enhanced applications with Rails/Python and React/React Native, partnering closely with product and design to turn ambiguity into clear, shippable scope. My expertise spans AWS (S3, DynamoDB, API Gateway), automated testing with RSpec, and modern AI tools like Cursor, GitHub Copilot, and AWS Bedrock.
+		body: `I am a Senior Full-Stack Software Engineer with 5+ years of experience building scalable web, mobile, and AI-powered applications. Dual-certified as a Google Cloud Professional Cloud Architect and AWS Solutions Architect – Associate, I specialize in Ruby on Rails, Python, React/React Native, and cloud-native architectures across AWS and GCP—partnering closely with product and design to turn complex requirements into reliable, high-impact software.
 
-	My AI-augmented development approach enables me to:
-	- Rapidly prototype and iterate on features while maintaining high code quality
-	- Write more secure and efficient code through AI-powered review and optimization
-	- Automate repetitive tasks, reducing development time by up to 40%
+Beyond using AI-assisted workflows (Cursor, Claude Code, GitHub Copilot) to accelerate delivery and code quality, I engineer production AI and cloud systems using Vertex AI, Gemini, AWS Bedrock, RAG, and serverless pipelines. Across recent roles, I have delivered measurable business and engineering outcomes:
+AI & Cloud Delivery: Engineered AI-powered marketing recommendations using GCP, Vertex AI, Gemini, and AWS Lambda, while strengthening platform reliability with 524+ unit tests and E2E QA validation.
+Scale & Integrations: Designed scalable database architectures and Material UI design tokens to enable 15+ partner integrations supporting 20,000+ monthly active users, and stabilized iOS/Android CI/CD pipelines to cut build failures by ~70%.
+Workflow Automation & Adoption: Automated core benefits workflows with Rails metaprogramming and Stimulus/Reflex—cutting turnaround time from 3–5 days to ~1 hour—and integrated a virtual coin payment system adopted in 80%+ of platform transactions.
+Security & Reliability: Remediated exposed secrets in source control to close security compliance gaps, refactored core payroll flows to reduce processing errors by ~40%, and raised RSpec test coverage above 85%.
 
-	Recently I have:
-	- Built AI-powered features that improved user engagement by 35% through personalized recommendations
-	- Integrated AI tools into our CI/CD pipeline, reducing code review time by 50% while maintaining 85%+ test coverage
-	- Led integrations with 15+ partners and boosted feature adoption to 98% through thoughtful UX and automation
-
-	I combine deep technical expertise with AI augmentation to deliver exceptional business value. I'm excited to bring this powerful combination to your team and help build the next generation of intelligent applications that deliver real impact.
-
-	Thank you for your time and consideration.
-
-	Sincerely,
-	Santiago Toquica Yanguas`,
+I bring senior ownership, strong architectural fundamentals, and hands-on experience shipping both traditional full-stack platforms and modern LLM-powered products. I would welcome the opportunity to bring this skill set to your engineering team and help build reliable, high-impact software.
+Thank you for your time and consideration.
+Sincerely,
+Santiago Toquica Yanguas`,
 		buttons: { print: 'Print', download: 'Download PDF' }
 	};
 
@@ -159,7 +153,7 @@
 			size: A4;
 		}
 		
-		body, .cl-container, .cl-content {
+		:global(body), .cl-container, .cl-content {
 			background-color: white !important;
 			color: black !important;
 			margin: 0;

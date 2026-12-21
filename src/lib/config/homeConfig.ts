@@ -68,44 +68,44 @@ export const homeConfig: Record<string, HomeConfig> = {
 			{
 				icon: "🤖",
 				title: "AI & Machine Learning",
-				technologies: "AWS Bedrock, Agentic AI, RAG, AI Code (Cursor, Avante), MCP/API",
-				description: "Building AI-powered applications with modern tooling, including agent systems, retrieval-augmented generation, and AI-assisted development"
+				technologies: "Vertex AI, Gemini, AWS Bedrock, RAG, MCP",
+				description: "I build AI recommendation systems and use Claude Code, Cursor, and GitHub Copilot to support development."
 			},
 			{
 				icon: "💻",
 				title: "Full Stack Development",
-				technologies: "Rails, React, Node.js, TypeScript, PostgreSQL, Redis",
-				description: "Building complete web applications from frontend to backend, including responsive UIs, robust APIs, and database design"
+				technologies: "Ruby on Rails, Python, React, TypeScript, PostgreSQL, Redis",
+				description: "I take web features from design through production, including user interfaces, APIs, and database design."
 			},
 			{
 				icon: "📱",
 				title: "Mobile Development",
-				technologies: "React Native, Capacitor, iOS, Android",
-				description: "Cross-platform mobile apps with native performance"
+				technologies: "React Native, Capacitor, iOS, Android, CI/CD",
+				description: "I ship iOS and Android apps and improve the build pipelines that keep releases reliable."
 			},
 			{
 				icon: "🚀",
 				title: "Startup Experience",
-				technologies: "Building scalable solutions",
-				description: "Experience in fast-paced environments with rapid iteration"
+				technologies: "End-to-end delivery, rapid iteration",
+				description: "I work with product and design to turn requirements into releases and refine them based on feedback."
 			},
 			{
 				icon: "🏗️",
 				title: "System Architecture",
-				technologies: "Designing scalable system architectures",
-				description: "Microservices, event-driven systems, and cloud-native solutions that handle millions of users"
+				technologies: "Microservices, modular monoliths, event-driven systems",
+				description: "I design systems around clear boundaries, maintainability, and the needs of the product."
 			},
 			{
 				icon: "💡",
 				title: "Technical Consulting",
-				technologies: "Providing expert guidance on technology decisions",
-				description: "Code reviews, best practices, and helping teams adopt modern development practices"
+				technologies: "Architecture decisions, code reviews, testing",
+				description: "I help teams weigh technical trade-offs, review code, and improve test coverage."
 			},
 			{
 				icon: "☁️",
 				title: "Cloud Services",
-				technologies: "AWS, Docker, Terraform",
-				description: "Cloud infrastructure, containerization, and infrastructure as code for scalable deployments"
+				technologies: "AWS, Google Cloud, Docker, Terraform",
+				description: "I hold cloud architecture certifications from AWS and Google Cloud and build cloud infrastructure with containers, serverless services, and infrastructure as code."
 			}
 		],
 		footer: {
@@ -141,44 +141,44 @@ export const homeConfig: Record<string, HomeConfig> = {
 			{
 				icon: "🤖",
 				title: "IA y Aprendizaje Automático",
-				technologies: "AWS Bedrock, Agentic AI, RAG, AI Code (Cursor, Avante), MCP/API",
-				description: "Desarrollo de aplicaciones potenciadas por IA con herramientas modernas, incluyendo sistemas de agentes, generación aumentada por recuperación y desarrollo asistido por IA"
+				technologies: "Vertex AI, Gemini, AWS Bedrock, RAG, MCP",
+				description: "Desarrollo sistemas de recomendación con IA y uso Claude Code, Cursor y GitHub Copilot como apoyo durante el desarrollo."
 			},
 			{
 				icon: "💻",
 				title: "Desarrollo Full Stack",
-				technologies: "Rails, React, Node.js, TypeScript, PostgreSQL, Redis",
-				description: "Construcción de aplicaciones web completas desde frontend hasta backend, incluyendo UI responsiva, APIs robustas y diseño de bases de datos"
+				technologies: "Ruby on Rails, Python, React, TypeScript, PostgreSQL, Redis",
+				description: "Llevo funcionalidades web desde el diseño hasta producción, incluidas interfaces, APIs y diseño de bases de datos."
 			},
 			{
 				icon: "📱",
 				title: "Desarrollo Móvil",
-				technologies: "React Native, Capacitor, iOS, Android",
-				description: "Aplicaciones móviles multiplataforma con rendimiento nativo"
+				technologies: "React Native, Capacitor, iOS, Android, CI/CD",
+				description: "Publico aplicaciones para iOS y Android y mejoro los procesos de compilación para lograr lanzamientos más fiables."
 			},
 			{
 				icon: "🚀",
 				title: "Experiencia en Startups",
-				technologies: "Construcción de soluciones escalables",
-				description: "Experiencia en entornos de rápido crecimiento con iteración rápida"
+				technologies: "Entrega de principio a fin, iteración rápida",
+				description: "Colaboro con producto y diseño para llevar los requisitos a producción y mejorar las entregas con base en los comentarios recibidos."
 			},
 			{
 				icon: "🏗️",
 				title: "Arquitectura de Sistemas",
-				technologies: "Diseño de arquitecturas de sistemas escalables",
-				description: "Microservicios, sistemas orientados a eventos y soluciones cloud-native que manejan millones de usuarios"
+				technologies: "Microservicios, monolitos modulares, sistemas orientados a eventos",
+				description: "Diseño sistemas con límites claros, facilidad de mantenimiento y atención a las necesidades del producto."
 			},
 			{
 				icon: "💡",
 				title: "Consultoría Técnica",
-				technologies: "Proporcionar orientación experta en decisiones tecnológicas",
-				description: "Revisiones de código, mejores prácticas y ayudar a equipos a adoptar prácticas de desarrollo modernas"
+				technologies: "Decisiones de arquitectura, revisión de código, pruebas",
+				description: "Ayudo a los equipos a evaluar alternativas técnicas, revisar código y ampliar la cobertura de pruebas."
 			},
 			{
 				icon: "☁️",
 				title: "Servicios en la Nube",
-				technologies: "AWS, Docker, Terraform",
-				description: "Infraestructura en la nube, containerización e infraestructura como código para despliegues escalables"
+				technologies: "AWS, Google Cloud, Docker, Terraform",
+				description: "Cuento con certificaciones de arquitectura de AWS y Google Cloud y desarrollo infraestructura con contenedores, servicios sin servidor e infraestructura como código."
 			}
 		],
 		footer: {
