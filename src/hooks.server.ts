@@ -1,4 +1,3 @@
-import { generateSitemap } from './lib/utils/sitemap';
 import type { Handle, HandleServerError } from '@sveltejs/kit';
 
 export const handle: Handle = async ({ event, resolve }) => {

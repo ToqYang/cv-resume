@@ -1,1 +1,1 @@
-<!-- The updated CV is served at /about. -->
+<!-- The updated CV is served at /aboutme. -->

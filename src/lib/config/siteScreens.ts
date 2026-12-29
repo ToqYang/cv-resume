@@ -1,6 +1,6 @@
 export const sitePages = [
 	{ route: 'home', en: 'Home', es: 'Inicio', variants: true },
-	{ route: 'about', en: 'CV', es: 'CV', variants: false },
+	{ route: 'aboutme', en: 'About Me', es: 'Sobre mí', variants: false },
 	{ route: 'projects', en: 'Projects', es: 'Proyectos', variants: false },
 	{ route: 'cover-letter', en: 'Cover Letter', es: 'Carta', variants: false },
 	{ route: 'style-guide', en: 'Style Guide', es: 'Guía', variants: true },

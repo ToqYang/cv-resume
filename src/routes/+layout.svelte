@@ -14,8 +14,15 @@
 	}));
 </script>
 
-<StructuredData type="website" />
-<StructuredData type="person" />
+{#if route === '/'}
+	<StructuredData />
+{/if}
+
+<svelte:head>
+	{#if isPrint}
+		<meta name="robots" content="noindex" />
+	{/if}
+</svelte:head>
 
 {#if isPrint}
 	<main><slot /></main>

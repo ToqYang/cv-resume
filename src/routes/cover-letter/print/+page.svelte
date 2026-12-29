@@ -23,24 +23,18 @@ Santiago Toquica Yanguas`,
 	const es = {
 		title: 'Carta de presentación',
 		greeting: 'Estimado/a responsable de selección:',
-		body: `Soy un ingeniero full‑stack y móvil que aprovecha la IA para entregar productos confiables con impacto medible. Me especializo en construir aplicaciones seguras mejoradas con IA utilizando Rails/Python y React/React Native, colaborando con producto y diseño para convertir requisitos ambiguos en un alcance claro y viable. Mi experiencia abarca AWS (S3, DynamoDB, API Gateway), pruebas automatizadas con RSpec y herramientas modernas de IA como Cursor, GitHub Copilot y AWS Bedrock.
+		body: `Soy ingeniero sénior full-stack con más de 5 años de experiencia desarrollando aplicaciones web, móviles y con IA a escala. Cuento con las certificaciones Google Cloud Professional Cloud Architect y AWS Solutions Architect – Associate. Trabajo con Ruby on Rails, Python, React/React Native y arquitecturas nativas de la nube en AWS y GCP, en colaboración con producto y diseño para convertir requisitos complejos en software fiable y de alto impacto.
 
-	Mi enfoque de desarrollo aumentado por IA me permite:
-	- Prototipar e iterar rápidamente en características manteniendo un código de alta calidad
-	- Escribir código más seguro y eficiente mediante revisión y optimización asistidas por IA
-	- Automatizar tareas repetitivas, reduciendo el tiempo de desarrollo hasta en un 40%
+Además de usar Cursor, Claude Code y GitHub Copilot para acelerar el desarrollo y mejorar la calidad del código, diseño y llevo a producción sistemas de IA y servicios en la nube con Vertex AI, Gemini, AWS Bedrock, RAG y flujos sin servidor. En mis puestos recientes he contribuido a estos resultados:
+Entrega de IA y servicios en la nube: Desarrollé recomendaciones de marketing con GCP, Vertex AI, Gemini y AWS Lambda, y reforcé la fiabilidad de la plataforma con más de 524 pruebas unitarias y validación de extremo a extremo con QA.
+Escala e integraciones: Diseñé arquitecturas de datos escalables y tokens de diseño de Material UI para habilitar más de 15 integraciones con socios y dar soporte a más de 20.000 usuarios activos mensuales. También estabilicé los flujos de CI/CD para iOS y Android, reduciendo los fallos de compilación en aproximadamente un 70 %.
+Automatización y adopción: Automaticé la generación de beneficios con metaprogramación en Rails y Stimulus/Reflex, reduciendo el plazo de 3–5 días a aproximadamente 1 hora. También integré un sistema de pago con monedas virtuales utilizado en más del 80 % de las transacciones de la plataforma.
+Seguridad y fiabilidad: Corregí la exposición de secretos en el control de versiones para cerrar brechas de cumplimiento, refactoricé flujos de nómina para reducir los errores de procesamiento en aproximadamente un 40 % y elevé la cobertura de RSpec por encima del 85 %.
 
-	Recientemente he:
-	- Desarrollado funciones con IA que mejoraron la participación de usuarios en un 35% a través de recomendaciones personalizadas
-	- Integrado herramientas de IA en nuestra canalización CI/CD, reduciendo el tiempo de revisión de código en un 50% manteniendo una cobertura de pruebas superior al 85%
-	- Liderado integraciones con más de 15 socios y aumentado la adopción de funciones al 98% mediante UX efectiva y automatización
-
-	Combino experiencia técnica profunda con el apoyo de la IA para ofrecer un valor de negocio excepcional. Me entusiasma la oportunidad de llevar esta poderosa combinación a su equipo y ayudar a construir la próxima generación de aplicaciones inteligentes que generen un impacto real.
-
-	Gracias por su tiempo y consideración.
-
-	Atentamente,
-	Santiago Toquica Yanguas`,
+Aporto experiencia liderando la entrega de software, fundamentos sólidos de arquitectura y experiencia práctica en plataformas full-stack y productos con modelos de lenguaje. Me gustaría contribuir a su equipo y ayudar a desarrollar software fiable y de alto impacto.
+Gracias por su tiempo y consideración.
+Atentamente,
+Santiago Toquica Yanguas`,
 		buttons: { print: 'Imprimir', download: 'Descargar PDF' }
 	};
 

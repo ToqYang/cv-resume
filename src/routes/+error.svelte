@@ -1,204 +1,184 @@
-<script>
-	import { base } from '$app/paths';
+<script lang="ts">
+	import { asset, resolve } from '$app/paths';
 	import { page } from '$app/stores';
 	import MetaTags from '$lib/components/SEO/MetaTags.svelte';
-
 
 	$: status = $page.status;
 	$: message = $page.error?.message || 'Page not found';
 </script>
 
-<MetaTags 
+<MetaTags
 	title="Page Not Found - Toq Yang"
+	noindex
 	description="The page you're looking for doesn't exist. Return to the homepage or explore other sections."
 />
 
 <div class="error-page">
-	<div class="container-main">
-		<div class="error-content">
-			<div class="error-image-container">
-				<img 
-					src="{base}/error.jpg"
-					alt=""
-					class="error-image"
-					draggable="false"
-					loading="lazy"
-				/>
-			</div>
-			<div class="error-code">{status}</div>
-			<h1 class="error-title">Page Not Found</h1>
-			
-			<div class="error-message">
+	<section class="error-panel" aria-labelledby="error-title">
+		<div class="panel-bar">
+			<span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+			<span class="error-code">{status}</span>
+		</div>
+		<div class="panel-body">
+			<img src={asset('/error.jpg')} alt="" width="736" height="562" draggable="false" />
+			<div class="error-content">
+				<h1 id="error-title">Page Not Found</h1>
 				{#if status === 404}
-					<p>We couldn't find the page you were looking for. It might have been moved or deleted.</p>
+					<p>
+						We couldn't find the page you were looking for. It might have been moved or deleted.
+					</p>
 				{:else}
 					<p>{message}</p>
 				{/if}
-			</div>
-
-			<div class="cta-buttons">
-				<a href="{base}/" class="btn btn-primary">
-					← Back to Home
-				</a>
-				<a href="{base}/contact" class="btn btn-secondary">
-					Contact Me
-				</a>
+				<div class="actions">
+					<a class="primary" href={resolve('/')}>← Back to Home</a>
+					<a href={resolve('/contact')}>Contact Me</a>
+				</div>
 			</div>
 		</div>
-	</div>
+	</section>
 </div>
 
-
 <style>
-	/* Error Image */
-	.error-image-container {
-		max-width: 300px;
-		margin: 0 auto 2rem;
-	}
-
-	.error-image {
-		width: 100%;
-		height: auto;
-		display: block;
-		border-radius: 12px;
-		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-	}
-
-	/* Base styles */
 	.error-page {
-		padding: 4rem 0 6rem;
-		min-height: 100vh;
+		--surface: #fff;
+		--chassis: #f7f5f0;
+		--ink: #18181b;
+		--muted: #52525b;
+		--wire: #27272a;
+		--signal: #c2410c;
+		--hover: #ffedd5;
+		min-height: clamp(32rem, 75svh, 46rem);
+		display: grid;
+		place-items: center;
+		padding: var(--section-gap, 20px) var(--page-gutter, 16px);
+		background: #e6e3dc radial-gradient(#bdb8ad 1px, transparent 1px) 0 0 / 20px 20px;
+		color: var(--ink);
+	}
+
+	:global(.dark) .error-page {
+		--surface: #16161b;
+		--chassis: #1c1c22;
+		--ink: #f4f4f5;
+		--muted: #d4d4d8;
+		--wire: #52525b;
+		--signal: #fb923c;
+		--hover: #431407;
+		background-color: #121216;
+		background-image: radial-gradient(#27272a 1px, transparent 1px);
+	}
+
+	.error-panel {
+		width: min(100%, 48rem);
+		border: 2px solid var(--wire);
+		border-radius: 12px;
+		background: var(--surface);
+		box-shadow: 6px 6px #27272a;
+	}
+
+	.panel-bar {
 		display: flex;
 		align-items: center;
+		justify-content: space-between;
+		padding: 8px var(--section-padding, 16px);
+		border-bottom: 2px solid var(--wire);
+		border-radius: 10px 10px 0 0;
+		background: var(--chassis);
 	}
 
-	.container-main {
-		width: 100%;
-		max-width: 1200px;
-		margin: 0 auto;
-		padding: 0 1.5rem;
+	.window-lights {
+		display: flex;
+		gap: 6px;
 	}
 
-	/* Error content */
-	.error-content {
-		text-align: center;
-		max-width: 800px;
-		margin: 0 auto;
+	.window-lights i {
+		width: 10px;
+		height: 10px;
+		border: 1px solid var(--wire);
+		border-radius: 50%;
+		background: var(--surface);
+	}
+
+	.window-lights i:first-child {
+		background: var(--signal);
 	}
 
 	.error-code {
-		font-size: 8rem;
-		font-weight: 900;
-		line-height: 1;
-		color: var(--primary-color, #000);
-		margin: 0 0 1rem;
-		opacity: 0.1;
-		position: relative;
+		color: var(--signal);
+		font:
+			700 0.875rem/1.5 'JetBrains Mono',
+			monospace;
 	}
 
-	.error-title {
-		font-size: 2.5rem;
-		font-weight: 700;
-		color: var(--text-primary, #1a1a1a);
-		margin: 0 0 1.5rem;
-		line-height: 1.2;
+	.panel-body {
+		display: grid;
+		align-items: center;
+		gap: clamp(16px, 4vw, 32px);
+		padding: var(--section-padding, 16px);
 	}
 
-	.error-message {
-		font-size: 1.25rem;
-		line-height: 1.6;
-		color: var(--text-secondary, #666);
-		margin-bottom: 3rem;
-		max-width: 600px;
-		margin-left: auto;
-		margin-right: auto;
+	img {
+		display: block;
+		width: min(100%, 20rem);
+		height: auto;
+		margin-inline: auto;
+		border: 2px solid var(--wire);
+		border-radius: 8px;
 	}
 
-	/* Buttons */
-	.cta-buttons {
+	h1 {
+		margin: 0 0 8px;
+		color: var(--ink);
+		font-size: clamp(1.625rem, 4vw, 2.25rem);
+	}
+
+	p {
+		margin: 0 0 16px;
+		color: var(--muted);
+	}
+
+	.actions {
 		display: flex;
-		gap: 1rem;
-		justify-content: center;
-		margin-bottom: 4rem;
 		flex-wrap: wrap;
+		gap: 10px;
 	}
 
-	.btn {
+	.actions a {
 		display: inline-flex;
 		align-items: center;
-		justify-content: center;
-		padding: 0.6rem 1.75rem;
-		border-radius: 50px;
-		font-weight: 600;
-		text-decoration: none;
-		transition: all 0.2s ease;
-		font-size: 0.95rem;
-		line-height: 1.3;
-		font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-		letter-spacing: -0.01em;
+		min-height: 44px;
+		padding: 8px 12px;
+		border: 2px solid var(--wire);
+		border-radius: 8px;
+		background: var(--chassis);
+		box-shadow: 2px 2px #27272a;
+		color: var(--ink);
+		font:
+			700 0.75rem/1.5 'JetBrains Mono',
+			monospace;
 	}
 
-	.btn-primary {
-		background-color: var(--primary-color, #000);
+	.actions .primary {
+		background: #c2410c;
 		color: #fff;
 	}
 
-	.btn-primary:hover {
-		background-color: var(--primary-dark, #333);
-		transform: translateY(-2px);
-		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	.actions a:hover {
+		text-decoration: underline;
 	}
 
-	.btn-secondary {
-		background-color: #fff;
-		color: var(--primary-color, #000);
-		border: 2px solid var(--primary-color, #000);
+	.actions a:not(.primary):hover {
+		background: var(--hover);
 	}
 
-	.btn-secondary:hover {
-		background-color: var(--primary-light, #f5f5f5);
-		transform: translateY(-2px);
-		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	.actions a:focus-visible {
+		outline: 2px solid var(--signal);
+		outline-offset: 3px;
 	}
 
-
-
-	/* Responsive styles */
-	@media (max-width: 768px) {
-		.error-page {
-			padding: 3rem 0 5rem;
-		}
-
-		.error-code {
-			font-size: 6rem;
-		}
-
-		.error-title {
-			font-size: 2rem;
-		}
-
-		.error-message {
-			font-size: 1.125rem;
-		}
-
-		.cta-buttons {
-			flex-direction: column;
-			align-items: center;
-		}
-
-		.btn {
-			width: 100%;
-			max-width: 280px;
-		}
-	}
-
-	@media (max-width: 480px) {
-		.error-code {
-			font-size: 5rem;
-		}
-
-		.error-title {
-			font-size: 1.75rem;
+	@media (min-width: 680px) {
+		.panel-body {
+			grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
 		}
 	}
 </style>

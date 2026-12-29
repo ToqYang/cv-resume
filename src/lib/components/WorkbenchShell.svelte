@@ -10,9 +10,10 @@
 
 	$: activeRoute = $page.route.id === '/' ? 'home' : $page.route.id?.slice(1);
 	$: locale = $currentLanguage === 'ES' ? 'es' : 'en';
-	const dockPages = sitePages.filter((item) => item.route !== 'style-guide').map((item) => ({
+	const dockPages = sitePages.filter((item) => item.route !== 'home' && item.route !== 'style-guide').map((item) => ({
 		...item,
 		label: item.route === 'cover-letter' ? { en: 'CL', es: 'CL' }
+			: item.route === 'aboutme' ? { en: 'CV', es: 'CV' }
 			: item.route === 'system-design' ? { en: 'Architecture', es: 'Arquitectura' }
 			: item
 	}));
@@ -57,6 +58,7 @@
 				href={siteHref(item.route, base)}
 				aria-current={activeRoute === item.route ? 'page' : undefined}
 				title={item.route === 'cover-letter' ? (locale === 'es' ? 'Carta de presentación' : 'Cover Letter') : undefined}
+				aria-label={item.route === 'cover-letter' ? (locale === 'es' ? 'CL — Carta de presentación' : 'CL — Cover Letter') : undefined}
 			>{item.label[locale]}</a>
 		{/each}
 	</nav>

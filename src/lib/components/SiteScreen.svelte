@@ -2,7 +2,8 @@
 	import { onMount } from 'svelte';
 	import DesignScreen from './DesignScreen.svelte';
 	import MetaTags from './SEO/MetaTags.svelte';
-	import { findScreen, siteHref, type ScreenDevice, type SitePage } from '$lib/config/siteScreens';
+	import { findScreen, type ScreenDevice, type SitePage } from '$lib/config/siteScreens';
+	import { siteUrl } from '$lib/config/siteSeo';
 	import { currentLanguage } from '$lib/stores/translations';
 
 	export let route: SitePage;
@@ -23,7 +24,7 @@
 	});
 </script>
 
-<MetaTags {title} {description} url={`https://toqyang.com${siteHref(route, '')}`} />
+<MetaTags {title} {description} url={new URL(route === 'home' ? '' : route, siteUrl).href} />
 
 {#if screen}
 	<DesignScreen {screen} {title} />

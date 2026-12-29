@@ -74,6 +74,15 @@ li + li { margin-top: 6px; }
 .stack { display: grid; align-content: start; gap: 20px; min-width: 0; }
 .entry + .entry { border-top: 1px solid var(--wire); margin-top: 16px; padding-top: 16px; }
 .tag { font-size: .75rem; background: var(--chassis); border: 1px solid var(--wire); padding: 2px 6px; border-radius: 4px; }
+.technical-skills {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 8px 16px; margin: 0; font-size: .9rem;
+}
+.technical-skills > div {
+  border-inline-start: 2px solid var(--wire); padding-inline-start: 10px;
+}
+.technical-skills dt { font-weight: 700; }
+.technical-skills dd { margin: 0; color: var(--muted); }
 [hidden] { display: none !important; }
 
 @media screen and (min-width: 640px) {

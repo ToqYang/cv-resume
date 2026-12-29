@@ -270,7 +270,7 @@
     left: 50%;
     transform: translateX(-50%);
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 3px;
     width: min(calc(100% - var(--page-gutter) * 2), 36rem);
     padding: 5px;
@@ -311,7 +311,7 @@
   @media (min-width: 760px) {
     .workbench-dock {
       width: min(calc(100% - var(--page-gutter) * 2), 42rem);
-      grid-template-columns: repeat(7, minmax(0, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
     }
     .workbench-dock a { padding-inline: 10px; }
   }

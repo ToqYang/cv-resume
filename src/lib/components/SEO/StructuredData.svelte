@@ -1,14 +1,9 @@
 <script lang="ts">
-  import { getPersonSchema, getWebsiteSchema } from '$lib/config/structured-data';
-  
-  export let type: 'website' | 'person' = 'website';
-  export let options: Record<string, any> = {};
-  
-  let schema: Record<string, any>;
-  
-  $: schema = type === 'person' ? getPersonSchema(options) : getWebsiteSchema(options);
+	import { portfolioSchema } from '$lib/config/structured-data';
+
+	const json = JSON.stringify(portfolioSchema).replace(/</g, '\\u003c');
 </script>
 
 <svelte:head>
-  {@html `<script type="application/ld+json">${JSON.stringify(schema)}</script>`}
+	{@html `<script type="application/ld+json">${json}</script>`}
 </svelte:head>

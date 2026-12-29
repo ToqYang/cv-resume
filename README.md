@@ -88,8 +88,6 @@ This website includes comprehensive SEO optimization:
 
 ```
 toqyang-website/
-├── scripts/
-│   └── postbuild.js        # Post-build script for sitemap generation
 ├── src/
 │   ├── lib/
 │   │   ├── components/
@@ -97,9 +95,8 @@ toqyang-website/
 │   │   │       ├── MetaTags.svelte
 │   │   │       └── StructuredData.svelte
 │   │   ├── config/
-│   │   │   └── structured-data.js  # JSON-LD structured data
-│   │   └── utils/
-│   │       └── sitemap.js   # Sitemap generation utility
+│   │   │   ├── siteSeo.ts         # Canonical site URL and identity
+│   │   │   └── structured-data.ts # JSON-LD structured data
 │   │   ├── stores/
 │   │   │   └── cvData.js          # CV data store
 │   │   ├── utils/
@@ -107,6 +104,8 @@ toqyang-website/
 │   │   └── config/
 │   │       └── cvConfig.js        # Configuration settings
 │   ├── routes/
+│   │   ├── sitemap.xml/          # Prerendered sitemap
+│   │   ├── robots.txt/           # Prerendered crawler directives
 │   │   ├── +layout.svelte         # Main layout
 │   │   └── +page.svelte           # CV page
 │   └── app.css                    # Global styles
