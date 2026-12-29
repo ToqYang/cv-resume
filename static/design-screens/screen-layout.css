@@ -329,6 +329,27 @@
   }
 }
 
+@media screen and (prefers-reduced-motion: no-preference) {
+  :where(.workbench-masthead-controls button, .workbench-dock a,
+    .workbench-content .actions a, .workbench-content .module,
+    .workbench-content .steps button, body[data-workbench-preview] .action) {
+    transition: background-color 140ms ease-out, color 140ms ease-out,
+      box-shadow 140ms ease-out, transform 140ms ease-out;
+  }
+
+  :where(.workbench-masthead-controls button, .workbench-dock a,
+    .workbench-content .actions a, .workbench-content .module,
+    .workbench-content .steps button, body[data-workbench-preview] .action):active {
+    transform: translate(1px, 1px);
+  }
+}
+
+@media screen and (hover: hover) {
+  .workbench-dock a:not([aria-current='page']):hover {
+    background-color: var(--chassis, #f7f5f0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;

@@ -224,6 +224,19 @@
 		gap: 12px;
 	}
 
+	@media screen and (prefers-reduced-motion: no-preference) {
+		.detail:not([hidden]) {
+			animation: reveal-capability 160ms ease-out;
+		}
+	}
+
+	@keyframes reveal-capability {
+		from {
+			opacity: 0.75;
+			transform: translateY(3px);
+		}
+	}
+
 	.active {
 		padding: 12px;
 		border: 2px solid var(--home-border);
