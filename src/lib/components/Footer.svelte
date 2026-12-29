@@ -1,26 +1,21 @@
 <script>
     import { base } from '$app/paths';
-    import { currentLanguage, getCurrentLanguage } from '$lib/stores/translations';
-    import { get } from 'svelte/store';
-    
-    // Get translations for the current language
-    $: language = getCurrentLanguage();
-    $: footer = {
-        styleGuide: 'Style Guide',
-        copyright: `© ${new Date().getFullYear()} Santiago Toquica Yanguas`
-    };
+    import { currentLanguage } from '$lib/stores/translations';
+
+    $: styleGuide = $currentLanguage === 'ES' ? 'Guía de estilos' : 'Style Guide';
+    const copyright = `© ${new Date().getFullYear()} Santiago Toquica Yanguas`;
 </script>
 
-<footer class="footer">
+<footer class="footer no-print">
     <div class="container">
         <div class="footer-content">
             <div class="footer-links">
                 <a href="{base}/style-guide" class="footer-link">
-                    {footer.styleGuide}
+                    {styleGuide}
                 </a>
             </div>
             <div class="copyright">
-                {footer.copyright}
+                {copyright}
             </div>
         </div>
     </div>
@@ -64,6 +59,10 @@
         font-size: 0.875rem;
         margin-top: 0.5rem;
         transition: color 0.3s ease;
+    }
+
+    @media print {
+        .footer { display: none; }
     }
 
     @media (max-width: 768px) {

@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home (Mobile) — Santiago Toquica Yanguas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            desk: '#E6E3DC',
+            chassis: '#F7F5F0',
+            surface: '#FFFFFF',
+            ink: '#18181B',
+            muted: '#52525B',
+            wire: '#27272A',
+            orange: '#C2410C',
+            'orange-soft': '#FFEDD5',
+            cobalt: '#1D4ED8',
+            'cobalt-soft': '#DBEAFE',
+            'dark-desk': '#121216',
+            'dark-chassis': '#1C1C22',
+            'dark-surface': '#16161B',
+            'dark-ink': '#F4F4F5',
+            'dark-muted': '#A1A1AA',
+            'dark-wire': '#3F3F46',
+            'dark-orange': '#FB923C',
+            'dark-orange-soft': '#431407',
+            'dark-cobalt': '#60A5FA',
+            'dark-cobalt-soft': '#1E3A8A',
+          },
+          fontFamily: {
+            sans: ['"Space Grotesk"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+    .dot-desk {
+      background-color: #E6E3DC;
+      background-image: radial-gradient(#BDB8AD 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .dark .dot-desk {
+      background-color: #121216;
+      background-image: radial-gradient(#27272A 1px, transparent 1px);
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="stylesheet" href="screen-layout.css">
+</head>
+<body data-workbench-export="mobile" class="min-h-[884px] dot-desk text-ink dark:text-dark-ink font-sans antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top System Menu Bar -->
+
+    <!-- Mobile Spatial Workbench -->
+    <main id="top" class="flex-1 w-full px-4 py-5 flex flex-col gap-5">
+      <!-- Window 1: Identity, Actions & Telemetry Rack -->
+      <section class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden">
+        <div class="px-3.5 py-2 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="w-2.5 h-2.5 rounded-full bg-orange border border-wire dark:border-dark-wire"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+          </div>
+          <span class="font-mono text-[11px] font-bold text-ink dark:text-dark-ink">README.md</span>
+          <span class="font-mono text-[11px] text-muted dark:text-dark-muted">5+ YRS · GCP/AWS ☁️</span>
+        </div>
+
+        <div class="p-4 flex flex-col gap-4">
+          <div class="flex items-center gap-3.5">
+            <span aria-hidden="true" class="w-16 h-16 rounded-lg inline-grid place-items-center bg-cobalt-soft text-3xl border-2 border-wire dark:border-dark-wire shrink-0">👨‍💻</span>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-mono text-[11px] font-bold text-orange dark:text-dark-orange uppercase tracking-wider">Software Engineer</span>
+              <h1 class="text-2xl font-bold tracking-tight text-ink dark:text-dark-ink">Hi, I&#39;m Santiago!</h1>
+            </div>
+          </div>
+
+          <p class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+            Full-Stack &amp; Mobile Developer with 5+ years of experience leveraging AI-powered tools (Cursor, GitHub Copilot, AWS Bedrock) to build digital products that increase user adoption by 98%, reduce process times by 96.5%, and drive measurable business growth. Skilled in handling SQL/NoSQL databases and cloud services, combining user insight with AI-augmented development to enable faster delivery, smarter collaboration, and impactful results through modern technologies and workflows.
+          </p>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <a href="about.html" class="py-2.5 px-3 rounded-lg bg-orange text-white border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+              Download CV
+            </a>
+            <a href="projects.html" class="py-2.5 px-3 rounded-lg bg-surface dark:bg-dark-surface text-ink dark:text-dark-ink border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-1.5">
+              View Projects
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <!-- 2x2 Tactile Telemetry Rack -->
+          <div class="grid grid-cols-2 gap-2.5 pt-1">
+            <div class="p-3 rounded-lg bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire flex flex-col gap-0.5">
+              <span class="font-mono text-[11px] text-muted dark:text-dark-muted">USER ADOPTION</span>
+              <span class="text-xl font-bold text-cobalt dark:text-dark-cobalt tabular-nums">+98%</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire flex flex-col gap-0.5">
+              <span class="font-mono text-[11px] text-muted dark:text-dark-muted">PROCESS TIME</span>
+              <span class="text-xl font-bold text-orange dark:text-dark-orange tabular-nums">-96.5%</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire flex flex-col gap-0.5">
+              <span class="font-mono text-[11px] text-muted dark:text-dark-muted">ACTIVE USERS</span>
+              <span class="text-xl font-bold text-ink dark:text-dark-ink tabular-nums">20K+</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire flex flex-col gap-0.5">
+              <span class="font-mono text-[11px] text-muted dark:text-dark-muted">RSPEC COVERAGE</span>
+              <span class="text-xl font-bold text-ink dark:text-dark-ink tabular-nums">&gt;85%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Window 2: 07_CAPABILITIES.SYS Switchboard -->
+      <section class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden flex flex-col">
+        <div class="px-3.5 py-2 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">deployed_code</span>
+            <h2 class="font-mono text-[11px] font-bold text-ink dark:text-dark-ink">07_CAPABILITIES.SYS</h2>
+          </div>
+          <span class="font-mono text-[11px] text-muted dark:text-dark-muted">SELECT MODULE</span>
+        </div>
+
+        <div class="p-3.5 grid grid-cols-2 gap-2.5">
+          <button type="button" aria-pressed="true" data-idx="0" class="mod-card text-left p-3 rounded-lg border-2 border-wire bg-cobalt-soft shadow-[2px_2px_0px_#27272A] transition-colors flex flex-col gap-1" aria-controls="capability-details">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-cobalt">MOD 01</span>
+              <span class="capability-dot" aria-hidden="true"></span>
+            </div>
+            <span class="font-bold text-xs text-ink">AI &amp; ML</span>
+            <span class="font-mono text-[11px] text-muted">Vertex AI · RAG</span>
+          </button>
+
+          <button type="button" aria-pressed="false" data-idx="1" class="mod-card text-left p-3 rounded-lg border-2 border-wire bg-chassis hover:bg-orange-soft transition-colors flex flex-col gap-1" aria-controls="capability-details">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-muted">MOD 02</span>
+              <span class="capability-dot" aria-hidden="true"></span>
+            </div>
+            <span class="font-bold text-xs text-ink">Full Stack</span>
+            <span class="font-mono text-[11px] text-muted">Rails · React · TS</span>
+          </button>
+
+          <button type="button" aria-pressed="false" data-idx="2" class="mod-card text-left p-3 rounded-lg border-2 border-wire bg-chassis hover:bg-orange-soft transition-colors flex flex-col gap-1" aria-controls="capability-details">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-muted">MOD 03</span>
+              <span class="capability-dot" aria-hidden="true"></span>
+            </div>
+            <span class="font-bold text-xs text-ink">Mobile Dev</span>
+            <span class="font-mono text-[11px] text-muted">React Native · iOS</span>
+          </button>
+
+          <button type="button" aria-pressed="false" data-idx="3" class="mod-card text-left p-3 rounded-lg border-2 border-wire bg-chassis hover:bg-orange-soft transition-colors flex flex-col gap-1" aria-controls="capability-details">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-muted">MOD 04</span>
+              <span class="capability-dot" aria-hidden="true"></span>
+            </div>
+            <span class="font-bold text-xs text-ink">Startups</span>
+            <span class="font-mono text-[11px] text-muted">0-to-1 · Iteration</span>
+          </button>
+
+          <button type="button" aria-pressed="false" data-idx="4" class="mod-card text-left p-3 rounded-lg border-2 border-wire bg-chassis hover:bg-orange-soft transition-colors flex flex-col gap-1" aria-controls="capability-details">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-muted">MOD 05</span>
+              <span class="capability-dot" aria-hidden="true"></span>
+            </div>
+            <span class="font-bold text-xs text-ink">Architecture</span>
+            <span class="font-mono text-[11px] text-muted">Event-driven</span>
+          </button>
+
+          <button type="button" aria-pressed="false" data-idx="5" class="mod-card text-left p-3 rounded-lg border-2 border-wire bg-chassis hover:bg-orange-soft transition-colors flex flex-col gap-1" aria-controls="capability-details">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold text-muted">MOD 06</span>
+              <span class="capability-dot" aria-hidden="true"></span>
+            </div>
+            <span class="font-bold text-xs text-ink">Consulting</span>
+            <span class="font-mono text-[11px] text-muted">Trade-offs · QA</span>
+          </button>
+
+          <button type="button" aria-pressed="false" data-idx="6" class="mod-card col-span-2 text-left p-3 rounded-lg border-2 border-wire bg-chassis hover:bg-orange-soft transition-colors flex items-center justify-between gap-2" aria-controls="capability-details">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-mono text-[11px] font-bold text-muted">MOD 07</span>
+              <span class="font-bold text-xs text-ink">Cloud Services</span>
+            </div>
+            <span class="font-mono text-[11px] text-muted">AWS · GCP · Terraform</span>
+            <span class="capability-dot" aria-hidden="true"></span>
+            </button>
+        </div>
+      </section>
+
+      <!-- Window 3: INSPECTOR.LOG Active Readout -->
+      <section id="capability-details" class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden flex flex-col">
+        <div class="px-3.5 py-2 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-cobalt"></span>
+            <h2 class="font-mono text-[11px] font-bold text-ink dark:text-dark-ink">INSPECTOR.LOG</h2>
+          </div>
+          <span id="spot-num" class="font-mono text-[11px] font-bold text-cobalt dark:text-dark-cobalt">MODULE 01 / 07</span>
+        </div>
+
+        <div class="p-4 flex flex-col gap-3.5">
+          <div class="p-3.5 rounded-lg bg-cobalt-soft dark:bg-dark-cobalt-soft border-2 border-wire dark:border-dark-wire flex flex-col gap-1">
+            <span class="font-mono text-[11px] font-bold text-cobalt dark:text-dark-cobalt uppercase">Active Capability</span>
+            <h3 id="spot-title" aria-live="polite" aria-atomic="true" class="text-xl font-bold text-ink dark:text-dark-ink">AI &amp; Machine Learning</h3>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <span class="font-mono text-[11px] font-bold text-muted dark:text-dark-muted uppercase">Stack &amp; Focus</span>
+            <p id="spot-stack" class="font-mono text-xs font-bold text-orange dark:text-dark-orange leading-relaxed">
+              Vertex AI · Gemini · AWS Bedrock · RAG · MCP
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-1 pt-2 border-t border-desk dark:border-dark-wire">
+            <span class="font-mono text-[11px] font-bold text-muted dark:text-dark-muted uppercase">Specification</span>
+            <p id="spot-desc" class="text-sm text-ink dark:text-dark-ink leading-relaxed">
+              I build AI recommendation systems and use Claude Code, Cursor, and GitHub Copilot to support development.
+            </p>
+          </div>
+
+          <!-- Hardware Step Controls -->
+          <div class="pt-2 border-t border-desk dark:border-dark-wire grid grid-cols-2 gap-2.5">
+            <button id="prev-mod" aria-controls="capability-details" type="button" class="py-2 px-3 rounded-lg bg-chassis dark:bg-dark-chassis border border-wire dark:border-dark-wire font-mono text-xs font-bold text-ink dark:text-dark-ink flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_back</span>
+              PREV
+            </button>
+            <button id="next-mod" aria-controls="capability-details" type="button" class="py-2 px-3 rounded-lg bg-chassis dark:bg-dark-chassis border border-wire dark:border-dark-wire font-mono text-xs font-bold text-ink dark:text-dark-ink flex items-center justify-center gap-1.5">
+              NEXT
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Mobile Hardware Dock (Home active) -->
+
+  </div>
+
+  <script>
+    (function () {
+      var modules = [
+        { num: 'MODULE 01 / 07', title: 'AI & Machine Learning', stack: 'Vertex AI · Gemini · AWS Bedrock · RAG · MCP', desc: 'I build AI recommendation systems and use Claude Code, Cursor, and GitHub Copilot to support development.' },
+        { num: 'MODULE 02 / 07', title: 'Full Stack Development', stack: 'Ruby on Rails · Python · React · TypeScript · PostgreSQL · Redis', desc: 'I take web features from design through production, including user interfaces, APIs, and database design.' },
+        { num: 'MODULE 03 / 07', title: 'Mobile Development', stack: 'React Native · Capacitor · iOS · Android · CI/CD', desc: 'I ship iOS and Android apps and improve the build pipelines that keep releases reliable.' },
+        { num: 'MODULE 04 / 07', title: 'Startup Experience', stack: 'End-to-end delivery · rapid iteration', desc: 'I work with product and design to turn requirements into releases and refine them based on feedback.' },
+        { num: 'MODULE 05 / 07', title: 'System Architecture', stack: 'Microservices · modular monoliths · event-driven systems', desc: 'I design systems around clear boundaries, maintainability, and the needs of the product.' },
+        { num: 'MODULE 06 / 07', title: 'Technical Consulting', stack: 'Architecture decisions · code reviews · testing', desc: 'I help teams weigh technical trade-offs, review code, and improve test coverage.' },
+        { num: 'MODULE 07 / 07', title: 'Cloud Services', stack: 'AWS · Google Cloud · Docker · Terraform', desc: 'I hold cloud architecture certifications from AWS and Google Cloud and build cloud infrastructure with containers, serverless services, and infrastructure as code.' }
+      ];
+
+      var currentIdx = 0;
+      var cards = document.querySelectorAll('.mod-card');
+
+      function selectModule(idx) {
+        currentIdx = (idx + modules.length) % modules.length;
+        var m = modules[currentIdx];
+        document.getElementById('spot-num').textContent = m.num;
+        document.getElementById('spot-title').textContent = m.title;
+        document.getElementById('spot-stack').textContent = m.stack;
+        document.getElementById('spot-desc').textContent = m.desc;
+        for (var id of ['spot-num', 'spot-title', 'spot-stack', 'spot-desc']) {
+          document.dispatchEvent(new CustomEvent('workbench:copy', { detail: document.getElementById(id) }));
+        }
+
+        cards.forEach(function (c, i) {
+          var isCol2 = i === 6;
+          var base = isCol2
+            ? 'mod-card col-span-2 text-left p-3 rounded-lg border-2 border-wire transition-colors flex items-center justify-between gap-2 '
+            : 'mod-card text-left p-3 rounded-lg border-2 border-wire transition-colors flex flex-col gap-1 ';
+          c.setAttribute('aria-pressed', String(i === currentIdx));
+          c.className = i === currentIdx
+            ? base + 'bg-cobalt-soft shadow-[2px_2px_0px_#27272A]'
+            : base + 'bg-chassis hover:bg-orange-soft';
+        });
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          selectModule(parseInt(card.getAttribute('data-idx'), 10));
+        });
+      });
+
+      document.getElementById('prev-mod').addEventListener('click', function () {
+        selectModule(currentIdx - 1);
+      });
+      document.getElementById('next-mod').addEventListener('click', function () {
+        selectModule(currentIdx + 1);
+      });
+
+
+    })();
+  </script>
+
+
+  <script src="preview-copy.js"></script>
+  <script type="module" src="preview-settings.js"></script>
+  <script src="preview-frame.js"></script>
+</body></html>

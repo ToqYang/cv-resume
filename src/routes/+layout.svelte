@@ -1,22 +1,24 @@
 <script>
 	import '../app.css';
-	import DarkModeButton from '$lib/components/DarkModeButton.svelte';
-	import LanguageButton from '$lib/components/LanguageButton.svelte';
-	import MetaTags from '$lib/components/SEO/MetaTags.svelte';
+	import { onMount } from 'svelte';
+	import { page } from '$app/stores';
+	import WorkbenchShell from '$lib/components/WorkbenchShell.svelte';
 	import StructuredData from '$lib/components/SEO/StructuredData.svelte';
+	import { currentLanguage } from '$lib/stores/translations';
 
-	// Default SEO values for the entire site
-	const siteUrl = 'https://toqyang.com';
+	$: route = $page.route.id ?? '/';
+	$: isPrint = route.endsWith('/print');
+
+	onMount(() => currentLanguage.subscribe((language) => {
+		document.documentElement.lang = language.toLowerCase();
+	}));
 </script>
 
-<!-- Add default SEO components -->
-<MetaTags />
 <StructuredData type="website" />
 <StructuredData type="person" />
 
-<DarkModeButton />
-<LanguageButton />
-
-<main>
-	<slot />
-</main>
+{#if isPrint}
+	<main><slot /></main>
+{:else}
+	<WorkbenchShell><slot /></WorkbenchShell>
+{/if}

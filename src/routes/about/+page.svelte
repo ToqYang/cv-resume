@@ -1,6 +1,5 @@
-<script lang="ts">
-	import CVPage from '$lib/components/CVPage.svelte';
-	import { getNewCvConfig } from '$lib/config/newCvConfig';
+<script>
+	import SiteScreen from '$lib/components/SiteScreen.svelte';
 </script>
 
-<CVPage getConfig={getNewCvConfig} />
+<SiteScreen route="about" description="Current CV and experience of Santiago Toquica Yanguas." />

@@ -1,4 +1,5 @@
-import { writable, get, derived, type Readable } from 'svelte/store';
+import { get, derived, type Readable } from 'svelte/store';
+import { languagePreference } from './preferences.js';
 
 // Type definitions
 interface Hero {
@@ -204,7 +205,7 @@ const translations: Record<Language, TranslationData> = {
 };
 
 // Create the store
-export const currentLanguage = writable<Language>('EN');
+export const currentLanguage = languagePreference;
 
 // Helper function to get translation
 export function t(key: string): string {

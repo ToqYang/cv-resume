@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Design — Santiago Toquica Yanguas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            desk: '#E6E3DC',
+            chassis: '#F7F5F0',
+            surface: '#FFFFFF',
+            ink: '#18181B',
+            muted: '#52525B',
+            wire: '#27272A',
+            orange: '#C2410C',
+            'orange-soft': '#FFEDD5',
+            cobalt: '#1D4ED8',
+            'cobalt-soft': '#DBEAFE',
+            'dark-desk': '#121216',
+            'dark-chassis': '#1C1C22',
+            'dark-surface': '#16161B',
+            'dark-ink': '#F4F4F5',
+            'dark-muted': '#A1A1AA',
+            'dark-wire': '#3F3F46',
+            'dark-orange': '#FB923C',
+            'dark-orange-soft': '#431407',
+            'dark-cobalt': '#60A5FA',
+            'dark-cobalt-soft': '#1E3A8A',
+          },
+          fontFamily: {
+            sans: ['"Space Grotesk"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+    .dot-desk {
+      background-color: #E6E3DC;
+      background-image: radial-gradient(#BDB8AD 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .dark .dot-desk {
+      background-color: #121216;
+      background-image: radial-gradient(#27272A 1px, transparent 1px);
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="stylesheet" href="screen-layout.css">
+</head>
+<body data-workbench-export="desktop" class="min-h-[1024px] dot-desk text-ink dark:text-dark-ink font-sans antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <main id="top" class="flex-1 max-w-6xl mx-auto w-full px-6 py-8 flex flex-col gap-6">
+      <!-- Hero Window -->
+      <section class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden">
+        <div class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-orange border border-wire dark:border-dark-wire"></span>
+            <span class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+            <span class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+          </div>
+          <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">ARCHITECTURE.SPEC — SYSTEM DESIGN</span>
+          <span class="font-mono text-xs text-muted dark:text-dark-muted">AWS · GCP</span>
+        </div>
+
+        <div class="p-6 flex items-center justify-between gap-8">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span id="hero-sub" class="font-mono text-xs font-bold text-orange dark:text-dark-orange uppercase tracking-wider">Scalable Architecture Solutions</span>
+            <h1 id="hero-title" class="text-3xl font-bold tracking-tight text-ink dark:text-dark-ink">System Design</h1>
+            <p id="hero-desc" class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+              I design and deliver web, mobile, and AI systems on AWS and Google Cloud, from API and data design through production.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <a id="cta-contact" href="contact-desktop.html" class="py-2.5 px-5 rounded-lg bg-orange text-white border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 hover:translate-x-[1px] hover:translate-y-[1px] transition-transform">
+              Get in Touch
+            </a>
+            <a id="cta-portfolio" href="projects.html" class="py-2.5 px-5 rounded-lg bg-surface dark:bg-dark-surface text-ink dark:text-dark-ink border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 hover:bg-chassis dark:hover:bg-dark-chassis transition-colors">
+              View Portfolio
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Areas of Expertise Window (with original emojis preserved) -->
+      <section class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden">
+        <div class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">hub</span>
+            <h2 id="exp-title" class="font-mono text-xs font-bold text-ink dark:text-dark-ink">AREAS OF EXPERTISE</h2>
+          </div>
+          <span class="font-mono text-xs text-muted dark:text-dark-muted">03 CORE PILLARS</span>
+        </div>
+
+        <div data-system-grid class="p-6 grid grid-cols-3 gap-5">
+          <!-- Pillar 1 -->
+          <div class="p-5 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="w-11 h-11 rounded-lg bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire flex items-center justify-center text-2xl">
+                🏗️
+              </div>
+              <h3 id="exp-0-title" class="text-lg font-bold text-ink dark:text-dark-ink">Architecture &amp; Integration</h3>
+              <p id="exp-0-desc" class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+                I design APIs and data models that make it easier to onboard partners and evolve features. At HANU FIT, this work helped support 15+ partner integrations and 20,000+ monthly active users.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">API Design</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">Data Modeling</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">Modular Monoliths</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">Event-Driven Systems</span>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="p-5 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="w-11 h-11 rounded-lg bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire flex items-center justify-center text-2xl">
+                ⚡
+              </div>
+              <h3 id="exp-1-title" class="text-lg font-bold text-ink dark:text-dark-ink">Performance Optimization</h3>
+              <p id="exp-1-desc" class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+                I optimize the parts users and teams wait for. At Symplifica, a Rails benefits generation pipeline reduced turnaround from 3–5 days to about 1 hour.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-orange-soft dark:bg-dark-orange-soft text-orange dark:text-dark-orange font-mono text-xs font-bold">Query &amp; Join Optimization</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">Workflow Automation</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">Performance Measurement</span>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="p-5 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="w-11 h-11 rounded-lg bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire flex items-center justify-center text-2xl">
+                🛡️
+              </div>
+              <h3 id="exp-2-title" class="text-lg font-bold text-ink dark:text-dark-ink">Reliability &amp; Security</h3>
+              <p id="exp-2-desc" class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+                I strengthen release quality with test coverage and safer source control. At Ansira, I helped improve reliability with 524+ unit tests and end-to-end QA validation.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">Unit &amp; End-to-End Testing</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">CI/CD</span>
+              <span class="px-2 py-0.5 rounded bg-surface dark:bg-dark-surface border border-wire dark:border-dark-wire font-mono text-xs text-ink dark:text-dark-ink">Secrets Management</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Hardware Dock (System Design active) -->
+
+  </div>
+
+
+
+
+  <script src="preview-copy.js"></script>
+  <script type="module" src="preview-settings.js"></script>
+  <script src="preview-frame.js"></script>
+</body></html>

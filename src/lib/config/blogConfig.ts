@@ -58,7 +58,7 @@ export const blogConfig: Record<string, BlogConfig> = {
 		articles: {
 			freeCodeCamp: [
 				{
-					title: 'Como centrar un Div con CSS',
+					title: 'Cómo centrar un div con CSS',
 					url: 'https://www.freecodecamp.org/espanol/news/author/toqyang/',
 					source: 'freeCodeCamp',
 					date: '2022',
@@ -172,7 +172,7 @@ export const blogConfig: Record<string, BlogConfig> = {
 		articles: {
 			freeCodeCamp: [
 				{
-					title: 'Como centrar un Div con CSS',
+					title: 'Cómo centrar un div con CSS',
 					url: 'https://www.freecodecamp.org/espanol/news/author/toqyang/',
 					source: 'freeCodeCamp',
 					date: '2022',

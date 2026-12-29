@@ -1,7 +1,8 @@
 <script>
+	import { base } from '$app/paths';
 	import { page } from '$app/stores';
 	import MetaTags from '$lib/components/SEO/MetaTags.svelte';
-	import BottomNav from '$lib/components/BottomNav.svelte';
+
 
 	$: status = $page.status;
 	$: message = $page.error?.message || 'Page not found';
@@ -12,13 +13,13 @@
 	description="The page you're looking for doesn't exist. Return to the homepage or explore other sections."
 />
 
-<main class="error-page">
+<div class="error-page">
 	<div class="container-main">
 		<div class="error-content">
 			<div class="error-image-container">
 				<img 
-					src="./error.jpg" 
-					alt="Page not found" 
+					src="{base}/error.jpg"
+					alt=""
 					class="error-image"
 					draggable="false"
 					loading="lazy"
@@ -36,18 +37,17 @@
 			</div>
 
 			<div class="cta-buttons">
-				<a href="/" class="btn btn-primary">
+				<a href="{base}/" class="btn btn-primary">
 					← Back to Home
 				</a>
-				<a href="/contact" class="btn btn-secondary">
+				<a href="{base}/contact" class="btn btn-secondary">
 					Contact Me
 				</a>
 			</div>
 		</div>
 	</div>
-</main>
+</div>
 
-<BottomNav />
 
 <style>
 	/* Error Image */

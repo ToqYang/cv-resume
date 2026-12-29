@@ -13,7 +13,9 @@ export function generateSitemap(baseUrl = 'https://toqyang.com', routes = []) {
     'about',
     'blog',
     'contact',
+    'cover-letter',
     'projects',
+    'style-guide',
     'system-design'
   ];
 

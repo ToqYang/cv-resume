@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import BottomNav from '$lib/components/BottomNav.svelte';
+
 	import { currentLanguage } from '$lib/stores/translations';
 	import { getCvConfig } from '$lib/config/cvConfig';
 
@@ -176,12 +176,12 @@
 	</div>
 
 	<!-- Print Button -->
-	<button class="print-button no-print" on:click={handlePrintCV} title={config.buttons.printTooltip}>
-		🖨️
+	<button type="button" class="print-button no-print" on:click={handlePrintCV} aria-label={config.buttons.printTooltip} title={config.buttons.printTooltip}>
+		<span aria-hidden="true">🖨️</span>
 	</button>
 
 	<!-- Bottom Navigation -->
-	<BottomNav currentPage="/about" />
+
 </div>
 
 <style>

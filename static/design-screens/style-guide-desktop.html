@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Guide — SANTIAGO.OS Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            desk: '#E6E3DC',
+            chassis: '#F7F5F0',
+            surface: '#FFFFFF',
+            ink: '#18181B',
+            muted: '#52525B',
+            wire: '#27272A',
+            orange: '#C2410C',
+            'orange-soft': '#FFEDD5',
+            cobalt: '#1D4ED8',
+            'cobalt-soft': '#DBEAFE',
+            'dark-desk': '#121216',
+            'dark-chassis': '#1C1C22',
+            'dark-surface': '#16161B',
+            'dark-ink': '#F4F4F5',
+            'dark-muted': '#A1A1AA',
+            'dark-wire': '#3F3F46',
+            'dark-orange': '#FB923C',
+            'dark-orange-soft': '#431407',
+            'dark-cobalt': '#60A5FA',
+            'dark-cobalt-soft': '#1E3A8A',
+          },
+          fontFamily: {
+            sans: ['"Space Grotesk"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+    .dot-desk {
+      background-color: #E6E3DC;
+      background-image: radial-gradient(#BDB8AD 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .dark .dot-desk {
+      background-color: #121216;
+      background-image: radial-gradient(#27272A 1px, transparent 1px);
+    }
+    [hidden] { display: none !important; }
+  </style>
+  <link rel="stylesheet" href="screen-layout.css">
+</head>
+<body data-workbench-export="desktop" class="min-h-[1024px] dot-desk text-ink font-sans antialiased dark:text-dark-ink" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <main id="top" class="flex-1 max-w-6xl mx-auto w-full px-6 py-8 flex flex-col gap-6">
+      <!-- Window 0: Overview & System Spec -->
+      <section class="rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+        <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-orange border border-wire dark:border-dark-wire"></span>
+            <span class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+            <span class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+          </div>
+          <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">STYLE_GUIDE.MD — TACTILE HARDWARE WORKBENCH</span>
+          <span class="font-mono text-xs text-muted dark:text-dark-muted">SPEC v2.0</span>
+        </div>
+
+        <div class="p-6 flex items-center justify-between gap-8">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <span class="font-mono text-xs font-bold text-orange uppercase tracking-wider dark:text-dark-orange">Design System Documentation</span>
+            <h1 class="text-3xl font-bold tracking-tight text-ink dark:text-dark-ink">SANTIAGO.OS — Visual &amp; Component Spec</h1>
+            <p class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+              A tactile, high-contrast hardware workbench system built on warm drafting-table neutrals, 2px structural wire borders, hard-offset ink shadows, and crisp geometric + monospace typography.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2 max-w-xs justify-end shrink-0">
+            <a href="#colors" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">01 Colors</a>
+            <a href="#typography" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">02 Type</a>
+            <a href="#text-styles" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">03 Text</a>
+            <a href="#breakpoints" class="px-2.5 py-1.5 rounded-lg bg-chassis dark:bg-dark-chassis border border-wire dark:border-dark-wire font-mono text-xs font-bold">Breakpoints</a>
+            <a href="#spacing" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">04 Spacing</a>
+            <a href="#radius" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">05 Radius</a>
+            <a href="#elevation" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">06 Shadows</a>
+            <a href="#components" class="px-2.5 py-1.5 rounded-lg bg-chassis border border-wire font-mono text-xs font-bold text-ink hover:bg-orange-soft dark:bg-dark-chassis dark:text-dark-ink dark:border-dark-wire">07 Buttons</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="breakpoints" class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A]">
+        <h2 class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire rounded-t-[10px] font-mono text-sm font-bold">Layout breakpoints</h2>
+        <div class="breakpoint-spec">
+          <dl class="text-sm">
+            <div><dt>Below 640 px</dt><dd>Single column. 16 px side gutters, increasing to 24 px at 375 px.</dd></div>
+            <div><dt>640–959 px</dt><dd>32 px side gutters and a 736 px content maximum. Projects switch to two columns at 760 px.</dd></div>
+            <div><dt>960–1,199 px</dt><dd>40 px side gutters and a 960 px content maximum. The CV switches to two columns.</dd></div>
+            <div><dt>1,200 px and up</dt><dd>48 px minimum side gutters and a centered 1,120 px content maximum.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+
+      <!-- Window 1: Color Tokens -->
+      <section id="colors" class="rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+        <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">palette</span>
+            <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">01_COLOR_TOKENS.SYS</h2>
+          </div>
+          <span class="font-mono text-xs text-muted dark:text-dark-muted">10 SEMANTIC TOKENS</span>
+        </div>
+
+        <div class="p-6 flex flex-col gap-6">
+          <!-- Surfaces & Neutrals -->
+          <div class="flex flex-col gap-3">
+            <span class="font-mono text-xs font-bold text-muted uppercase dark:text-dark-muted">Surfaces, Ink &amp; Wire</span>
+            <div class="grid grid-cols-6 gap-3">
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-desk border-b-2 border-wire dark:border-dark-wire"></div>
+                <div class="p-2.5 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">desk</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#E6E3DC</span>
+                  <span class="text-xs text-muted dark:text-dark-muted">Dot canvas</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-chassis border-b-2 border-wire dark:bg-dark-chassis dark:border-dark-wire"></div>
+                <div class="p-2.5 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">chassis</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#F7F5F0</span>
+                  <span class="text-xs text-muted dark:text-dark-muted">Bars &amp; tiles</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-surface border-b-2 border-wire dark:bg-dark-surface dark:border-dark-wire"></div>
+                <div class="p-2.5 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">surface</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#FFFFFF</span>
+                  <span class="text-xs text-muted dark:text-dark-muted">Window body</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-ink border-b-2 border-wire dark:border-dark-wire"></div>
+                <div class="p-2.5 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">ink</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#18181B</span>
+                  <span class="text-xs text-muted dark:text-dark-muted">Primary text</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-muted border-b-2 border-wire dark:border-dark-wire"></div>
+                <div class="p-2.5 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">muted</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#52525B</span>
+                  <span class="text-xs text-muted dark:text-dark-muted">Secondary</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-wire border-b-2 border-wire dark:border-dark-wire"></div>
+                <div class="p-2.5 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">wire</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#27272A</span>
+                  <span class="text-xs text-muted dark:text-dark-muted">Borders &amp; shadow</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hardware Accents -->
+          <div class="flex flex-col gap-3">
+            <span class="font-mono text-xs font-bold text-muted uppercase dark:text-dark-muted">Signal &amp; Interactive Accents</span>
+            <div class="grid grid-cols-4 gap-3">
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-orange border-b-2 border-wire dark:border-dark-wire"></div>
+                <div class="p-3 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">orange</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#C2410C · Primary CTA</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-orange-soft border-b-2 border-wire dark:border-dark-wire dark:bg-dark-orange-soft"></div>
+                <div class="p-3 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">orange-soft</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#FFEDD5 · Hover state</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-cobalt border-b-2 border-wire dark:border-dark-wire"></div>
+                <div class="p-3 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">cobalt</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#1D4ED8 · Active &amp; KPI</span>
+                </div>
+              </div>
+              <div class="rounded-lg border-2 border-wire overflow-hidden bg-surface dark:bg-dark-surface dark:border-dark-wire">
+                <div class="h-14 bg-cobalt-soft border-b-2 border-wire dark:border-dark-wire dark:bg-dark-cobalt-soft"></div>
+                <div class="p-3 flex flex-col gap-0.5">
+                  <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">cobalt-soft</span>
+                  <span class="font-mono text-xs text-muted dark:text-dark-muted">#DBEAFE · Active card</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Window 2 & 3 Split: Typography H1-H6 (7 cols) + Text Styles (5 cols) -->
+      <div class="grid grid-cols-12 gap-6 items-start">
+        <!-- Typography H1-H6 -->
+        <section id="typography" class="col-span-7 rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+          <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-base text-orange dark:text-dark-orange" aria-hidden="true">text_fields</span>
+              <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">02_TYPOGRAPHY.SYS</h2>
+            </div>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">SPACE GROTESK · H1–H6</span>
+          </div>
+
+          <div class="divide-y divide-desk dark:divide-dark-desk">
+            <div class="p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold dark:bg-dark-cobalt-soft dark:text-dark-cobalt">H1</span>
+                <span class="text-4xl font-bold tracking-tight text-ink dark:text-dark-ink">Heading H1</span>
+              </div>
+              <span class="font-mono text-xs text-muted dark:text-dark-muted">36px / 700</span>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold dark:bg-dark-cobalt-soft dark:text-dark-cobalt">H2</span>
+                <span class="text-3xl font-bold tracking-tight text-ink dark:text-dark-ink">Heading H2</span>
+              </div>
+              <span class="font-mono text-xs text-muted dark:text-dark-muted">30px / 700</span>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold dark:bg-dark-cobalt-soft dark:text-dark-cobalt">H3</span>
+                <span class="text-2xl font-bold text-ink dark:text-dark-ink">Heading H3</span>
+              </div>
+              <span class="font-mono text-xs text-muted dark:text-dark-muted">24px / 700</span>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold dark:bg-dark-cobalt-soft dark:text-dark-cobalt">H4</span>
+                <span class="text-xl font-semibold text-ink dark:text-dark-ink">Heading H4</span>
+              </div>
+              <span class="font-mono text-xs text-muted dark:text-dark-muted">20px / 600</span>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold dark:bg-dark-cobalt-soft dark:text-dark-cobalt">H5</span>
+                <span class="text-lg font-semibold text-ink dark:text-dark-ink">Heading H5</span>
+              </div>
+              <span class="font-mono text-xs text-muted dark:text-dark-muted">18px / 600</span>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold dark:bg-dark-cobalt-soft dark:text-dark-cobalt">H6</span>
+                <span class="text-base font-semibold text-ink dark:text-dark-ink">Heading H6</span>
+              </div>
+              <span class="font-mono text-xs text-muted dark:text-dark-muted">16px / 600</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Text Styles & Telemetry -->
+        <section id="text-styles" class="col-span-5 rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+          <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">article</span>
+              <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">03_TEXT_STYLES.SYS</h2>
+            </div>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">PROSE &amp; MONO</span>
+          </div>
+
+          <div class="divide-y divide-desk dark:divide-dark-desk">
+            <div class="p-4 flex flex-col gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-orange-soft text-orange font-mono text-xs font-bold w-fit dark:bg-dark-orange-soft dark:text-dark-orange">text-lead · 18px</span>
+              <p class="text-lg leading-relaxed text-ink dark:text-dark-ink">This is lead text used for important introductions and hero summaries.</p>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-orange-soft text-orange font-mono text-xs font-bold w-fit dark:bg-dark-orange-soft dark:text-dark-orange">text-paragraph · 14px</span>
+              <p class="text-sm leading-relaxed text-muted dark:text-dark-muted">This is paragraph text used for body content, capability specs, and detailed descriptions.</p>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-orange-soft text-orange font-mono text-xs font-bold w-fit dark:bg-dark-orange-soft dark:text-dark-orange">text-small · 12px</span>
+              <p class="text-xs leading-normal text-muted dark:text-dark-muted">This is small text used for captions, metadata, and secondary information.</p>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5">
+              <span class="px-2 py-0.5 rounded bg-cobalt-soft text-cobalt font-mono text-xs font-bold w-fit dark:bg-dark-cobalt-soft dark:text-dark-cobalt">mono-telemetry · tabular</span>
+              <p class="font-mono text-xs font-bold uppercase tracking-wider text-ink tabular-nums dark:text-dark-ink">
+                +98% ADOPTION · -96.5% LATENCY · 20K+ MAU
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Window 4 & 5 Split: Spacing (6 cols) + Border Radius (6 cols) -->
+      <div class="grid grid-cols-12 gap-6 items-start">
+        <!-- Spacing -->
+        <section id="spacing" class="col-span-6 rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+          <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">straighten</span>
+              <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">04_SPACING.SYS</h2>
+            </div>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">6 SCALE STEPS</span>
+          </div>
+
+          <div class="p-5 grid grid-cols-3 gap-3">
+            <div class="p-3 rounded-lg bg-chassis border border-wire flex flex-col items-center justify-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-1 h-1 bg-cobalt rounded-sm"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">XS · 0.25rem</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis border border-wire flex flex-col items-center justify-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-2 h-2 bg-cobalt rounded-sm"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">SM · 0.5rem</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis border border-wire flex flex-col items-center justify-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-4 h-4 bg-cobalt rounded-sm"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">MD · 1rem</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis border border-wire flex flex-col items-center justify-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-6 h-6 bg-orange rounded-sm"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">LG · 1.5rem</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis border border-wire flex flex-col items-center justify-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-8 h-8 bg-orange rounded-sm"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">XL · 2rem</span>
+            </div>
+            <div class="p-3 rounded-lg bg-chassis border border-wire flex flex-col items-center justify-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-12 h-12 bg-orange rounded-sm"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">XXL · 3rem</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Border Radius -->
+        <section id="radius" class="col-span-6 rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+          <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-base text-orange dark:text-dark-orange" aria-hidden="true">rounded_corner</span>
+              <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">05_BORDER_RADIUS.SYS</h2>
+            </div>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">5 SHAPE TOKENS</span>
+          </div>
+
+          <div class="p-5 grid grid-cols-5 gap-3">
+            <div class="p-2.5 rounded-lg bg-chassis border border-wire flex flex-col items-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-12 h-12 bg-cobalt border-2 border-wire rounded dark:border-dark-wire"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">SM 4px</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-chassis border border-wire flex flex-col items-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-12 h-12 bg-cobalt border-2 border-wire rounded-lg dark:border-dark-wire"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">MD 8px</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-chassis border border-wire flex flex-col items-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-12 h-12 bg-cobalt border-2 border-wire rounded-xl dark:border-dark-wire"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">LG 12px</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-chassis border border-wire flex flex-col items-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-12 h-12 bg-orange border-2 border-wire rounded-2xl dark:border-dark-wire"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">XL 16px</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-chassis border border-wire flex flex-col items-center gap-2 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="w-12 h-12 bg-orange border-2 border-wire rounded-full dark:border-dark-wire"></div>
+              <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">Pill</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Window 6: Elevation & Shadows -->
+      <section id="elevation" class="rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+        <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">layers</span>
+            <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">06_ELEVATION_SHADOWS.SYS</h2>
+          </div>
+          <span class="font-mono text-xs text-muted dark:text-dark-muted">HARD-OFFSET #27272A · NO BLUR</span>
+        </div>
+
+        <div class="p-6 grid grid-cols-4 gap-4">
+          <div class="p-4 rounded-xl bg-chassis border-2 border-wire shadow-[6px_6px_0px_#27272A] flex flex-col gap-1 dark:bg-dark-chassis dark:border-dark-wire">
+            <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">Window Frame</span>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">6px 6px 0px #27272A</span>
+          </div>
+          <div class="p-4 rounded-xl bg-chassis border-2 border-wire shadow-[4px_4px_0px_#27272A] flex flex-col gap-1 dark:bg-dark-chassis dark:border-dark-wire">
+            <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">Hardware Dock</span>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">4px 4px 0px #27272A</span>
+          </div>
+          <div class="p-4 rounded-lg bg-surface border-2 border-wire shadow-[3px_3px_0px_#27272A] flex flex-col gap-1 dark:bg-dark-surface dark:border-dark-wire">
+            <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">Action Button</span>
+            <span class="font-mono text-xs text-muted dark:text-dark-muted">3px 3px 0px #27272A</span>
+          </div>
+          <div class="p-4 rounded-lg bg-cobalt-soft border-2 border-wire shadow-[2px_2px_0px_#27272A] flex flex-col gap-1 dark:border-dark-wire dark:bg-dark-cobalt-soft">
+            <span class="font-mono text-xs font-bold text-cobalt dark:text-dark-cobalt">Active Module</span>
+            <span class="font-mono text-xs text-ink dark:text-dark-ink">2px 2px 0px #27272A</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Window 7: Buttons & Component Specimens -->
+      <section id="components" class="rounded-xl bg-surface border-2 border-wire shadow-[6px_6px_0px_#27272A] overflow-hidden dark:bg-dark-surface dark:border-dark-wire">
+        <div class="px-4 py-2.5 bg-chassis border-b-2 border-wire flex items-center justify-between dark:bg-dark-chassis dark:border-dark-wire">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-base text-orange dark:text-dark-orange" aria-hidden="true">widgets</span>
+            <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">07_BUTTONS_AND_COMPONENTS.SYS</h2>
+          </div>
+          <span class="font-mono text-xs text-muted dark:text-dark-muted">PRIMARY · SECONDARY · SMALL · LARGE</span>
+        </div>
+
+        <div class="p-6 grid grid-cols-12 gap-6">
+          <!-- Buttons -->
+          <div class="col-span-4 flex flex-col gap-3">
+            <span class="font-mono text-xs font-bold text-muted uppercase dark:text-dark-muted">Button Variants</span>
+            <div class="p-4 rounded-lg bg-chassis border border-wire flex flex-col gap-3 dark:bg-dark-chassis dark:border-dark-wire">
+              <button type="button" disabled class="py-2.5 px-4 rounded-lg bg-orange text-white border-2 border-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 dark:border-dark-wire">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+                Button Primary
+              </button>
+              <button type="button" disabled class="py-2.5 px-4 rounded-lg bg-surface text-ink border-2 border-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 dark:bg-dark-surface dark:text-dark-ink dark:border-dark-wire">
+                Button Secondary
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <button type="button" disabled class="py-1.5 px-3 rounded-lg bg-cobalt text-white border-2 border-wire shadow-[2px_2px_0px_#27272A] font-mono text-xs font-bold uppercase dark:border-dark-wire">Small Button</button>
+                <button type="button" disabled class="py-3 px-5 rounded-lg bg-ink text-white border-2 border-wire shadow-[3px_3px_0px_#27272A] font-mono text-xs font-bold uppercase dark:border-dark-wire">Large Button</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Telemetry & Module Cards -->
+          <div class="col-span-4 flex flex-col gap-3">
+            <span class="font-mono text-xs font-bold text-muted uppercase dark:text-dark-muted">Module Switch States</span>
+            <div class="p-4 rounded-lg bg-chassis border border-wire flex flex-col gap-3 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="p-3 rounded-lg border-2 border-wire bg-cobalt-soft shadow-[2px_2px_0px_#27272A] flex flex-col gap-1 dark:border-dark-wire dark:bg-dark-cobalt-soft">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold text-cobalt dark:text-dark-cobalt">MOD 01 · ACTIVE</span>
+                  <span class="w-2 h-2 rounded-full bg-cobalt"></span>
+                </div>
+                <span class="font-bold text-sm text-ink dark:text-dark-ink">AI &amp; Machine Learning</span>
+              </div>
+              <div class="p-3 rounded-lg border-2 border-wire bg-surface flex flex-col gap-1 dark:bg-dark-surface dark:border-dark-wire">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold text-muted dark:text-dark-muted">MOD 02 · IDLE</span>
+                  <span class="w-2 h-2 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
+                </div>
+                <span class="font-bold text-sm text-ink dark:text-dark-ink">Full Stack Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Telemetry Readouts -->
+          <div class="col-span-4 flex flex-col gap-3">
+            <span class="font-mono text-xs font-bold text-muted uppercase dark:text-dark-muted">Telemetry Readouts</span>
+            <div class="p-4 rounded-lg bg-chassis border border-wire grid grid-cols-2 gap-3 dark:bg-dark-chassis dark:border-dark-wire">
+              <div class="p-3 rounded-lg bg-surface border-2 border-wire flex flex-col gap-0.5 dark:bg-dark-surface dark:border-dark-wire">
+                <span class="font-mono text-xs text-muted dark:text-dark-muted">ADOPTION</span>
+                <span class="text-xl font-bold text-cobalt tabular-nums dark:text-dark-cobalt">+98%</span>
+              </div>
+              <div class="p-3 rounded-lg bg-surface border-2 border-wire flex flex-col gap-0.5 dark:bg-dark-surface dark:border-dark-wire">
+                <span class="font-mono text-xs text-muted dark:text-dark-muted">LATENCY</span>
+                <span class="text-xl font-bold text-orange tabular-nums dark:text-dark-orange">-96.5%</span>
+              </div>
+              <div class="col-span-2 p-3 rounded-lg bg-surface border-2 border-wire flex items-center justify-between dark:bg-dark-surface dark:border-dark-wire">
+                <span class="font-mono text-xs text-muted dark:text-dark-muted">TEST COVERAGE</span>
+                <span class="text-lg font-bold text-ink tabular-nums dark:text-dark-ink">&gt;85% RSpec</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Hardware Dock -->
+
+  </div>
+
+
+  <script src="preview-copy.js"></script>
+  <script type="module" src="preview-settings.js"></script>
+  <script src="preview-frame.js"></script>
+</body></html>
