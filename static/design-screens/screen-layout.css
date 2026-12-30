@@ -330,17 +330,43 @@
 }
 
 @media screen and (prefers-reduced-motion: no-preference) {
-  :where(.workbench-masthead-controls button, .workbench-dock a,
-    .workbench-content .actions a, .workbench-content .module,
-    .workbench-content .steps button, body[data-workbench-preview] .action) {
+  :is(.workbench-masthead-controls button, .workbench-dock a,
+    .workbench-content .actions a, .workbench-content button,
+    body[data-workbench-preview] .action, body[data-workbench-export] button,
+    [data-compact-contact] a):not(:disabled) {
     transition: background-color 140ms ease-out, color 140ms ease-out,
-      box-shadow 140ms ease-out, transform 140ms ease-out;
+      transform 140ms ease-out, filter 140ms ease-out;
   }
 
-  :where(.workbench-masthead-controls button, .workbench-dock a,
-    .workbench-content .actions a, .workbench-content .module,
-    .workbench-content .steps button, body[data-workbench-preview] .action):active {
-    transform: translate(1px, 1px);
+  @media (hover: hover) and (pointer: fine) {
+    :is(.workbench-masthead-controls button, .workbench-dock a,
+      .workbench-content .actions a, .workbench-content button,
+      body[data-workbench-preview] .action, body[data-workbench-export] button,
+      [data-compact-contact] a):not(:disabled):hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+  }
+
+  :is(.workbench-masthead-controls button, .workbench-dock a,
+    .workbench-content .actions a, .workbench-content button,
+    body[data-workbench-preview] .action, body[data-workbench-export] button,
+    [data-compact-contact] a):not(:disabled):active {
+    transform: translate(1px, 2px);
+    filter: brightness(0.92);
+    transition-duration: 80ms;
+  }
+
+  :is(.workbench-content .home-page, .workbench-content .error-panel,
+    body[data-workbench-preview] main, body[data-workbench-export] main) {
+    animation: workbench-appear 180ms ease-out;
+  }
+}
+
+@keyframes workbench-appear {
+  from {
+    opacity: 0.88;
+    transform: translateY(4px);
   }
 }
 
