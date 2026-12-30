@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
+    "predev": "npm run build:screen-css",
     "build": "vite build",
+    "prebuild": "npm run build:screen-css",
+    "build:screen-css": "tailwindcss --config tailwind.screens.config.js --input src/design-screens.css --output static/design-screens/tailwind.generated.css --minify",
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
@@ -28,6 +31,7 @@
     "prettier-plugin-svelte": "^3.0.0",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
+    "tailwindcss": "3.4.19",
     "tslib": "^2.9.1",
     "typescript": "^5.9.3",
     "vite": "^7.3.8"

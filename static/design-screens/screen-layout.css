@@ -257,6 +257,16 @@
     cursor: pointer;
   }
 
+  .workbench-masthead .material-symbols-outlined,
+  .workbench-content .material-symbols-outlined {
+    display: inline-block;
+    flex: 0 0 1em;
+    inline-size: 1em;
+    block-size: 1em;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
   .workbench-masthead .material-symbols-outlined { font-size: 16px; }
   .workbench-masthead .workbench-masthead-language { color: var(--cobalt, #1d4ed8); }
 

@@ -163,4 +163,6 @@ Thumbs.db
 
 # Temporary files
 *.tmp
-*.temp 
+*.temp
+# Compiled design screen CSS
+/static/design-screens/tailwind.generated.css

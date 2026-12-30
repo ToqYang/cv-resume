@@ -9,9 +9,11 @@
 	$: route = $page.route.id ?? '/';
 	$: isPrint = route.endsWith('/print');
 
-	onMount(() => currentLanguage.subscribe((language) => {
-		document.documentElement.lang = language.toLowerCase();
-	}));
+	onMount(() =>
+		currentLanguage.subscribe((language) => {
+			document.documentElement.lang = language.toLowerCase();
+		})
+	);
 </script>
 
 {#if route === '/'}
@@ -21,6 +23,10 @@
 <svelte:head>
 	{#if isPrint}
 		<meta name="robots" content="noindex" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..700&display=swap"
+		/>
 	{/if}
 </svelte:head>
 
