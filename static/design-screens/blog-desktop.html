@@ -1,255 +1,550 @@
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog — Santiago Toquica Yanguas</title>
-  <link rel="stylesheet" href="tailwind.generated.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;icon_names=menu_book&amp;display=block">
-  <style>
-    .material-symbols-outlined {
-      display: inline-block;
-      width: 1em;
-      height: 1em;
-      line-height: 1 !important;
-      overflow: hidden;
-      white-space: nowrap;
-      vertical-align: middle;
-    }
-    .dot-desk {
-      background-color: #E6E3DC;
-      background-image: radial-gradient(#BDB8AD 1px, transparent 1px);
-      background-size: 20px 20px;
-    }
-    .dark .dot-desk {
-      background-color: #121216;
-      background-image: radial-gradient(#27272A 1px, transparent 1px);
-    }
-    [hidden] { display: none !important; }
-  </style>
-  <link rel="stylesheet" href="screen-layout.css">
-  <link rel="stylesheet" href="blog-pagination.css">
-</head>
-<body data-workbench-export="desktop" class="min-h-[1024px] dot-desk text-ink dark:text-dark-ink font-sans antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
-  <div class="min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Blog — Santiago Toquica Yanguas</title>
+		<link rel="stylesheet" href="tailwind.generated.css" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;icon_names=menu_book&amp;display=block"
+		/>
+		<style>
+			.material-symbols-outlined {
+				display: inline-block;
+				width: 1em;
+				height: 1em;
+				line-height: 1 !important;
+				overflow: hidden;
+				white-space: nowrap;
+				vertical-align: middle;
+			}
+			.dot-desk {
+				background-color: #e6e3dc;
+				background-image: radial-gradient(#bdb8ad 1px, transparent 1px);
+				background-size: 20px 20px;
+			}
+			.dark .dot-desk {
+				background-color: #121216;
+				background-image: radial-gradient(#27272a 1px, transparent 1px);
+			}
+			[hidden] {
+				display: none !important;
+			}
+		</style>
+		<link rel="stylesheet" href="screen-layout.css" />
+		<link rel="stylesheet" href="blog-pagination.css" />
+	</head>
+	<body
+		data-workbench-export="desktop"
+		class="min-h-[1024px] dot-desk text-ink dark:text-dark-ink font-sans antialiased"
+		data-stitch-vh="min-h-[1024px]===min-h-screen"
+	>
+		<div
+			class="min-h-[1024px] flex flex-col justify-between"
+			data-stitch-vh="min-h-[1024px]===min-h-screen"
+		>
+			<main id="top" class="flex-1 max-w-6xl mx-auto w-full px-6 py-8 flex flex-col gap-6">
+				<!-- Header & Filter Window -->
+				<section
+					class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden"
+				>
+					<div
+						class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between"
+					>
+						<div class="flex items-center gap-1.5">
+							<span
+								class="w-3 h-3 rounded-full bg-orange border border-wire dark:border-dark-wire"
+							></span>
+							<span
+								class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"
+							></span>
+							<span
+								class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"
+							></span>
+						</div>
+						<span class="font-mono text-xs font-bold text-ink dark:text-dark-ink"
+							>PUBLICATIONS.LOG — 10 ARTICLES</span
+						>
+						<span class="font-mono text-xs text-muted dark:text-dark-muted"
+							>freeCodeCamp · Medium</span
+						>
+					</div>
 
-    <main id="top" class="flex-1 max-w-6xl mx-auto w-full px-6 py-8 flex flex-col gap-6">
-      <!-- Header & Filter Window -->
-      <section class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden">
-        <div class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between">
-          <div class="flex items-center gap-1.5">
-            <span class="w-3 h-3 rounded-full bg-orange border border-wire dark:border-dark-wire"></span>
-            <span class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
-            <span class="w-3 h-3 rounded-full bg-desk border border-wire dark:border-dark-wire"></span>
-          </div>
-          <span class="font-mono text-xs font-bold text-ink dark:text-dark-ink">PUBLICATIONS.LOG — 10 ARTICLES</span>
-          <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp · Medium</span>
-        </div>
+					<div class="p-6 flex items-center justify-between gap-8">
+						<div class="flex flex-col gap-2 max-w-xl">
+							<span
+								class="font-mono text-xs font-bold text-orange dark:text-dark-orange uppercase tracking-wider"
+								>Technical Writing</span
+							>
+							<h1
+								id="blog-title"
+								class="text-3xl font-bold tracking-tight text-ink dark:text-dark-ink"
+							>
+								Blog
+							</h1>
+							<p id="blog-desc" class="text-sm leading-relaxed text-muted dark:text-dark-muted">
+								Technical articles and tutorials about programming, web development, and technology.
+							</p>
+						</div>
 
-        <div class="p-6 flex items-center justify-between gap-8">
-          <div class="flex flex-col gap-2 max-w-xl">
-            <span class="font-mono text-xs font-bold text-orange dark:text-dark-orange uppercase tracking-wider">Technical Writing</span>
-            <h1 id="blog-title" class="text-3xl font-bold tracking-tight text-ink dark:text-dark-ink">Blog</h1>
-            <p id="blog-desc" class="text-sm leading-relaxed text-muted dark:text-dark-muted">
-              Technical articles and tutorials about programming, web development, and technology.
-            </p>
-          </div>
+						<!-- Source Filter Keys -->
+						<div
+							id="article-filters"
+							role="group"
+							aria-label="Filter articles by source"
+							class="flex items-center gap-2.5 shrink-0"
+						>
+							<button
+								type="button"
+								data-filter="all"
+								aria-pressed="true"
+								class="filter-btn px-3.5 py-2 rounded-lg bg-cobalt text-white border-2 border-wire dark:border-dark-wire shadow-[2px_2px_0px_#27272A] font-mono text-xs font-bold"
+							>
+								All Articles (10)
+							</button>
+							<button
+								type="button"
+								data-filter="freeCodeCamp"
+								aria-pressed="false"
+								class="filter-btn px-3.5 py-2 rounded-lg bg-chassis dark:bg-dark-chassis text-ink dark:text-dark-ink border-2 border-wire dark:border-dark-wire font-mono text-xs font-bold hover:bg-orange-soft dark:hover:bg-dark-orange-soft"
+							>
+								freeCodeCamp (8)
+							</button>
+							<button
+								type="button"
+								data-filter="Medium"
+								aria-pressed="false"
+								class="filter-btn px-3.5 py-2 rounded-lg bg-chassis dark:bg-dark-chassis text-ink dark:text-dark-ink border-2 border-wire dark:border-dark-wire font-mono text-xs font-bold hover:bg-orange-soft dark:hover:bg-dark-orange-soft"
+							>
+								Medium (2)
+							</button>
+						</div>
+					</div>
+				</section>
 
-          <!-- Source Filter Keys -->
-          <div id="article-filters" role="group" aria-label="Filter articles by source" class="flex items-center gap-2.5 shrink-0">
-            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn px-3.5 py-2 rounded-lg bg-cobalt text-white border-2 border-wire dark:border-dark-wire shadow-[2px_2px_0px_#27272A] font-mono text-xs font-bold">
-              All Articles (10)
-            </button>
-            <button type="button" data-filter="freeCodeCamp" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg bg-chassis dark:bg-dark-chassis text-ink dark:text-dark-ink border-2 border-wire dark:border-dark-wire font-mono text-xs font-bold hover:bg-orange-soft dark:hover:bg-dark-orange-soft">
-              freeCodeCamp (8)
-            </button>
-            <button type="button" data-filter="Medium" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg bg-chassis dark:bg-dark-chassis text-ink dark:text-dark-ink border-2 border-wire dark:border-dark-wire font-mono text-xs font-bold hover:bg-orange-soft dark:hover:bg-dark-orange-soft">
-              Medium (2)
-            </button>
-          </div>
-        </div>
-      </section>
+				<!-- Articles Grid Window -->
+				<section
+					class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden"
+				>
+					<div
+						class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between"
+					>
+						<div class="flex items-center gap-2">
+							<span
+								class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt"
+								aria-hidden="true"
+								>menu_book</span
+							>
+							<h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">
+								ARTICLES_INDEX.SYS
+							</h2>
+						</div>
+						<span id="page-indicator" class="font-mono text-xs text-muted dark:text-dark-muted"
+							>SHOWING 5 PER PAGE</span
+						>
+					</div>
 
-      <!-- Articles Grid Window -->
-      <section class="rounded-xl bg-surface dark:bg-dark-surface border-2 border-wire dark:border-dark-wire shadow-[6px_6px_0px_#27272A] overflow-hidden">
-        <div class="px-4 py-2.5 bg-chassis dark:bg-dark-chassis border-b-2 border-wire dark:border-dark-wire flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <span class="material-symbols-outlined text-base text-cobalt dark:text-dark-cobalt" aria-hidden="true">menu_book</span>
-            <h2 class="font-mono text-xs font-bold text-ink dark:text-dark-ink">ARTICLES_INDEX.SYS</h2>
-          </div>
-          <span id="page-indicator" class="font-mono text-xs text-muted dark:text-dark-muted">SHOWING 5 PER PAGE</span>
-        </div>
+					<div id="articles-grid" class="p-6 grid grid-cols-3 gap-4">
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>CSS</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-1" class="text-base font-bold text-ink dark:text-dark-ink">
+									Cómo centrar un div con CSS
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">
+									Tutorial sobre cómo centrar elementos div usando CSS.
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-1"
+									aria-labelledby="article-link-1 article-title-1"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-        <div id="articles-grid" class="p-6 grid grid-cols-3 gap-4">
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp">
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">CSS</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-1" class="text-base font-bold text-ink dark:text-dark-ink">Cómo centrar un div con CSS</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">Tutorial sobre cómo centrar elementos div usando CSS.</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-1" aria-labelledby="article-link-1 article-title-1" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>JavaScript</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-2" class="text-base font-bold text-ink dark:text-dark-ink">
+									JavaScript Array Methods
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted">
+									Comprehensive guide to JavaScript array methods.
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-2"
+									aria-labelledby="article-link-2 article-title-2"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp">
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">JavaScript</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-2" class="text-base font-bold text-ink dark:text-dark-ink">JavaScript Array Methods</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted">Comprehensive guide to JavaScript array methods.</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-2" aria-labelledby="article-link-2 article-title-2" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>React</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-3" class="text-base font-bold text-ink dark:text-dark-ink">
+									React Hooks Tutorial
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted">
+									Complete guide to React Hooks with practical examples.
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-3"
+									aria-labelledby="article-link-3 article-title-3"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp">
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">React</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-3" class="text-base font-bold text-ink dark:text-dark-ink">React Hooks Tutorial</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted">Complete guide to React Hooks with practical examples.</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-3" aria-labelledby="article-link-3 article-title-3" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>Node.js</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-4" class="text-base font-bold text-ink dark:text-dark-ink">
+									Node.js API Development
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted">
+									Building RESTful APIs with Node.js and Express.
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-4"
+									aria-labelledby="article-link-4 article-title-4"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp">
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">Node.js</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-4" class="text-base font-bold text-ink dark:text-dark-ink">Node.js API Development</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted">Building RESTful APIs with Node.js and Express.</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-4" aria-labelledby="article-link-4 article-title-4" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>TypeScript</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-5" class="text-base font-bold text-ink dark:text-dark-ink">
+									TypeScript Fundamentals
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted">
+									Introduction to TypeScript for JavaScript developers.
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-5"
+									aria-labelledby="article-link-5 article-title-5"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp">
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">TypeScript</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-5" class="text-base font-bold text-ink dark:text-dark-ink">TypeScript Fundamentals</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted">Introduction to TypeScript for JavaScript developers.</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-5" aria-labelledby="article-link-5 article-title-5" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+							hidden
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>Database</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-6" class="text-base font-bold text-ink dark:text-dark-ink">
+									MongoDB Database Design
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">
+									Best practices for MongoDB schema design and optimization
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-6"
+									aria-labelledby="article-link-6 article-title-6"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp" hidden>
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">Database</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-6" class="text-base font-bold text-ink dark:text-dark-ink">MongoDB Database Design</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">Best practices for MongoDB schema design and optimization</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-6" aria-labelledby="article-link-6 article-title-6" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+							hidden
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>Git</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-7" class="text-base font-bold text-ink dark:text-dark-ink">
+									Git Workflow Strategies
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">
+									Advanced Git workflows for team collaboration
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-7"
+									aria-labelledby="article-link-7 article-title-7"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp" hidden>
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">Git</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-7" class="text-base font-bold text-ink dark:text-dark-ink">Git Workflow Strategies</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">Advanced Git workflows for team collaboration</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-7" aria-labelledby="article-link-7 article-title-7" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="freeCodeCamp"
+							hidden
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>DevOps</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted"
+										>freeCodeCamp</span
+									>
+								</div>
+								<h3 id="article-title-8" class="text-base font-bold text-ink dark:text-dark-ink">
+									Docker Containerization
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">
+									Containerizing applications with Docker
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2022</span>
+								<a
+									id="article-link-8"
+									aria-labelledby="article-link-8 article-title-8"
+									href="https://www.freecodecamp.org/espanol/news/author/toqyang/"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="freeCodeCamp" hidden>
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">DevOps</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">freeCodeCamp</span>
-              </div>
-              <h3 id="article-title-8" class="text-base font-bold text-ink dark:text-dark-ink">Docker Containerization</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">Containerizing applications with Docker</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2022</span>
-              <a id="article-link-8" aria-labelledby="article-link-8 article-title-8" href="https://www.freecodecamp.org/espanol/news/author/toqyang/" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="Medium"
+							hidden
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-orange-soft dark:bg-dark-orange-soft text-orange dark:text-dark-orange font-mono text-xs font-bold"
+										>Portfolio</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted">Medium</span>
+								</div>
+								<h3 id="article-title-9" class="text-base font-bold text-ink dark:text-dark-ink">
+									Portfolio Project: DAILYAPP
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted">
+									Our project helps people find a route to reduce the time spent on daily
+									activities.
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2020</span>
+								<a
+									id="article-link-9"
+									aria-labelledby="article-link-9 article-title-9"
+									href="https://medium.com/@ToqYang"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="Medium" hidden>
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-orange-soft dark:bg-dark-orange-soft text-orange dark:text-dark-orange font-mono text-xs font-bold">Portfolio</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">Medium</span>
-              </div>
-              <h3 id="article-title-9" class="text-base font-bold text-ink dark:text-dark-ink">Portfolio Project: DAILYAPP</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted">Our project helps people find a route to reduce the time spent on daily activities.</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2020</span>
-              <a id="article-link-9" aria-labelledby="article-link-9 article-title-9" href="https://medium.com/@ToqYang" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
+						<article
+							class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4"
+							data-source="Medium"
+							hidden
+						>
+							<div class="flex flex-col gap-2.5">
+								<div class="flex items-center justify-between">
+									<span
+										class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold"
+										>React</span
+									>
+									<span class="font-mono text-xs text-muted dark:text-dark-muted">Medium</span>
+								</div>
+								<h3 id="article-title-10" class="text-base font-bold text-ink dark:text-dark-ink">
+									React Best Practices
+								</h3>
+								<p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">
+									Best practices for React development and component architecture
+								</p>
+							</div>
+							<div
+								class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+							>
+								<span class="text-muted dark:text-dark-muted">2020</span>
+								<a
+									id="article-link-10"
+									aria-labelledby="article-link-10 article-title-10"
+									href="https://medium.com/@ToqYang"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-bold text-orange dark:text-dark-orange hover:underline"
+									>Read Article →</a
+								>
+							</div>
+						</article>
+					</div>
 
-          <article class="article-card p-4 rounded-xl bg-chassis dark:bg-dark-chassis border-2 border-wire dark:border-dark-wire shadow-[3px_3px_0px_#27272A] flex flex-col justify-between gap-4" data-source="Medium" hidden>
-            <div class="flex flex-col gap-2.5">
-              <div class="flex items-center justify-between">
-                <span class="px-2 py-0.5 rounded bg-cobalt-soft dark:bg-dark-cobalt-soft text-cobalt dark:text-dark-cobalt font-mono text-xs font-bold">React</span>
-                <span class="font-mono text-xs text-muted dark:text-dark-muted">Medium</span>
-              </div>
-              <h3 id="article-title-10" class="text-base font-bold text-ink dark:text-dark-ink">React Best Practices</h3>
-              <p class="text-xs leading-relaxed text-muted dark:text-dark-muted text-balance">Best practices for React development and component architecture</p>
-            </div>
-            <div class="pt-3 border-t border-wire/20 dark:border-dark-wire flex items-center justify-between font-mono text-xs">
-              <span class="text-muted dark:text-dark-muted">2020</span>
-              <a id="article-link-10" aria-labelledby="article-link-10 article-title-10" href="https://medium.com/@ToqYang" target="_blank" rel="noopener noreferrer" class="font-bold text-orange dark:text-dark-orange hover:underline">Read Article →</a>
-            </div>
-          </article>
-        </div>
+					<!-- Hardware Pagination Bar -->
+					<div
+						class="px-6 py-4 bg-chassis dark:bg-dark-chassis border-t-2 border-wire dark:border-dark-wire flex items-center justify-between font-mono text-xs"
+						id="article-pagination"
+						role="navigation"
+						aria-label="Article pages"
+					>
+						<span id="pagination-status" aria-live="polite">Page 1 of 2 · 10 articles</span>
+						<div id="page-numbers" class="flex items-center gap-2"></div>
+					</div>
+				</section>
+			</main>
 
-        <!-- Hardware Pagination Bar -->
-        <div class="px-6 py-4 bg-chassis dark:bg-dark-chassis border-t-2 border-wire dark:border-dark-wire flex items-center justify-between font-mono text-xs" id="article-pagination" role="navigation" aria-label="Article pages">
-          <span id="pagination-status" aria-live="polite">Page 1 of 2 · 10 articles</span>
-          <div id="page-numbers" class="flex items-center gap-2"></div>
-        </div>
-      </section>
-    </main>
+			<!-- Hardware Dock (Blog active) -->
+		</div>
 
-
-    <!-- Hardware Dock (Blog active) -->
-
-  </div>
-
-
-
-
-  <script src="preview-copy.js"></script>
-  <script type="module" src="preview-settings.js"></script>
-  <script src="blog-pagination.js"></script>
-  <script src="preview-frame.js"></script>
-</body></html>
+		<script type="module" src="preview-settings.js"></script>
+		<script src="blog-pagination.js"></script>
+		<script src="preview-frame.js"></script>
+	</body>
+</html>

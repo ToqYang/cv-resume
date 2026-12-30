@@ -11,13 +11,18 @@
 
 	let device: ScreenDevice = 'mobile';
 	$: screen = findScreen(route) ?? findScreen(`${route}-${device}`);
-	$: title = route === 'home'
-		? ($currentLanguage === 'ES' ? 'Santiago Toquica Yanguas · Ingeniero de software' : 'Santiago Toquica Yanguas · Software Engineer')
-		: screen?.page[$currentLanguage === 'ES' ? 'es' : 'en'] ?? '';
+	$: title =
+		route === 'home'
+			? $currentLanguage === 'ES'
+				? 'Santiago Toquica Yanguas · Ingeniero de software'
+				: 'Santiago Toquica Yanguas · Software Engineer'
+			: (screen?.page[$currentLanguage === 'ES' ? 'es' : 'en'] ?? '');
 
 	onMount(() => {
 		const desktop = matchMedia('(min-width: 960px)');
-		const update = () => { device = desktop.matches ? 'desktop' : 'mobile'; };
+		const update = () => {
+			device = desktop.matches ? 'desktop' : 'mobile';
+		};
 		update();
 		desktop.addEventListener('change', update);
 		return () => desktop.removeEventListener('change', update);

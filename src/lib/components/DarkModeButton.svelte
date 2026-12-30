@@ -3,9 +3,9 @@
 </script>
 
 <div class="dark-mode-button">
-	<button 
-		class="dark-mode-toggle" 
-		on:click={toggleDarkMode} 
+	<button
+		class="dark-mode-toggle"
+		on:click={toggleDarkMode}
 		title={$isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}
 		aria-label={$isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}
 		aria-pressed={$isDarkMode}
@@ -30,7 +30,13 @@
 		top: 20px;
 		right: 20px;
 		z-index: 1002;
-		font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+		font-family:
+			'Inter',
+			-apple-system,
+			BlinkMacSystemFont,
+			'Segoe UI',
+			Roboto,
+			sans-serif;
 	}
 
 	.dark-mode-toggle {

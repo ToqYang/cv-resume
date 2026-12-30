@@ -33,13 +33,13 @@ This website includes comprehensive SEO optimization:
 #### Meta Tags
 
 ```svelte
-<MetaTags 
-  title="Page Title"
-  description="Page description for search engines"
-  keywords="keyword1, keyword2, keyword3"
-  url="https://toqyang.com/page-path"
-  image="https://toqyang.com/image.jpg"
-  type="website"
+<MetaTags
+	title="Page Title"
+	description="Page description for search engines"
+	keywords="keyword1, keyword2, keyword3"
+	url="https://toqyang.com/page-path"
+	image="https://toqyang.com/image.jpg"
+	type="website"
 />
 ```
 
@@ -60,17 +60,20 @@ This website includes comprehensive SEO optimization:
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/yourusername/toqyang-website.git
    cd toqyang-website
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Start the development server**
+
    ```bash
    npm run dev
    ```
@@ -124,14 +127,14 @@ Edit the CV data in `src/lib/stores/cvData.js`:
 ```javascript
 // Update personal information
 const personalInfo = {
-  name: 'Your Name',
-  title: 'Your Title',
-  email: 'your.email@example.com',
-  phone: '+1 (555) 123-4567',
-  location: 'Your City, State',
-  website: 'https://yourwebsite.com',
-  linkedin: 'https://linkedin.com/in/yourprofile',
-  github: 'https://github.com/yourusername'
+	name: 'Your Name',
+	title: 'Your Title',
+	email: 'your.email@example.com',
+	phone: '+1 (555) 123-4567',
+	location: 'Your City, State',
+	website: 'https://yourwebsite.com',
+	linkedin: 'https://linkedin.com/in/yourprofile',
+	github: 'https://github.com/yourusername'
 };
 ```
 
@@ -154,13 +157,13 @@ Modify the sections array in `cvConfig.js`:
 
 ```javascript
 sections: [
-  'personal',
-  'skills',
-  'experience',
-  'education',
-  'projects',
-  'certifications'  // Add custom sections
-]
+	'personal',
+	'skills',
+	'experience',
+	'education',
+	'projects',
+	'certifications' // Add custom sections
+];
 ```
 
 ### 4. Update Skills
@@ -208,24 +211,28 @@ pdf: {
 ## 🎯 Features Breakdown
 
 ### Responsive Design
+
 - Mobile-first approach
 - Breakpoints: 768px (mobile), 1024px (tablet), 1200px (desktop)
 - Flexible grid layouts
 - Optimized typography scaling
 
 ### Print Optimization
+
 - Clean print styles
 - Proper page breaks
 - Hidden navigation elements
 - Optimized colors for printing
 
 ### Data Management
+
 - Centralized Svelte store
 - Easy data updates
 - JSON export/import capability
 - Modular structure
 
 ### Performance
+
 - Optimized bundle size
 - Lazy loading
 - Efficient re-renders
@@ -234,6 +241,7 @@ pdf: {
 ## 🎨 Design Inspiration
 
 This CV template is inspired by:
+
 - [Modern CV Template](https://meca1.github.io/cv/) - Clean, professional design
 - [Awesome CV](https://github.com/posquit0/Awesome-CV) - LaTeX template structure
 
@@ -242,6 +250,7 @@ This CV template is inspired by:
 ### Vercel (Recommended)
 
 1. Install Vercel CLI:
+
    ```bash
    npm i -g vercel
    ```
@@ -254,6 +263,7 @@ This CV template is inspired by:
 ### Netlify
 
 1. Build the project:
+
    ```bash
    npm run build
    ```

@@ -6,7 +6,7 @@ import svelte from 'eslint-plugin-svelte';
 import globals from 'globals';
 
 export default [
-	{ ignores: ['build/**', '.svelte-kit/**'] },
+	{ ignores: ['build/**', '.svelte-kit/**', 'output/**'] },
 	js.configs.recommended,
 	...ts.configs['flat/recommended'],
 	...svelte.configs.recommended,

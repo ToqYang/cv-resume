@@ -6,11 +6,11 @@ export default defineConfig({
 	plugins: [sveltekit()],
 	resolve: {
 		alias: {
-			'$lib': path.resolve(__dirname, './src/lib')
+			$lib: path.resolve(__dirname, './src/lib')
 		}
 	},
 	server: {
 		port: 5173,
 		open: true
 	}
-}); 
+});

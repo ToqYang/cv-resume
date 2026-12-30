@@ -36,4 +36,4 @@
 		background-color: var(--primary-color);
 		border-radius: 2px;
 	}
-</style> 
+</style>

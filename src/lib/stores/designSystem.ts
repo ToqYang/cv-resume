@@ -167,21 +167,21 @@ export const designSystem = writable<DesignSystem>(defaultDesignSystem);
 
 // Helper functions to update design system
 export const updateColors = (colors: Partial<Colors>) => {
-	designSystem.update(system => ({
+	designSystem.update((system) => ({
 		...system,
 		colors: { ...system.colors, ...colors }
 	}));
 };
 
 export const updateTypography = (typography: Partial<Typography>) => {
-	designSystem.update(system => ({
+	designSystem.update((system) => ({
 		...system,
 		typography: { ...system.typography, ...typography }
 	}));
 };
 
 export const updateSpacing = (spacing: Partial<Spacing>) => {
-	designSystem.update(system => ({
+	designSystem.update((system) => ({
 		...system,
 		spacing: { ...system.spacing, ...spacing }
 	}));

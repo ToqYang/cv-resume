@@ -1,5 +1,4 @@
 <script lang="ts">
-
 	import { currentLanguage } from '$lib/stores/translations';
 
 	const en = {
@@ -39,7 +38,8 @@ Santiago Toquica Yanguas`,
 	};
 
 	function letterParts(body: string) {
-		const parts: ({ kind: 'paragraph'; text: string } | { kind: 'bullets'; items: string[] })[] = [];
+		const parts: ({ kind: 'paragraph'; text: string } | { kind: 'bullets'; items: string[] })[] =
+			[];
 		for (const line of body.split('\n').map((value) => value.trim())) {
 			if (line.startsWith('- ')) {
 				const previous = parts[parts.length - 1];
@@ -86,10 +86,10 @@ Santiago Toquica Yanguas`,
 		<h1 class="cl-title">{t.title}</h1>
 		<p class="cl-paragraph">{t.greeting}</p>
 		<div class="cl-body">
-			{#each letterParts(t.body) as part}
+			{#each letterParts(t.body) as part, index (index)}
 				{#if part.kind === 'bullets'}
 					<ul class="cl-bullets">
-						{#each part.items as item}
+						{#each part.items as item, index (index)}
 							<li class="cl-list">{item}</li>
 						{/each}
 					</ul>
@@ -103,10 +103,15 @@ Santiago Toquica Yanguas`,
 	</article>
 
 	<!-- Print Button -->
-	<button type="button" class="print-button no-print" on:click={handlePrint} aria-label={t.buttons.print} title={t.buttons.print}>
+	<button
+		type="button"
+		class="print-button no-print"
+		on:click={handlePrint}
+		aria-label={t.buttons.print}
+		title={t.buttons.print}
+	>
 		<span aria-hidden="true">🖨️</span>
 	</button>
-
 </div>
 
 <style>
@@ -130,10 +135,19 @@ Santiago Toquica Yanguas`,
 		margin-bottom: var(--spacing-4);
 	}
 
-	.cl-paragraph { line-height: 1.6; margin: 0 0 0.75rem 0; }
-	.cl-bullets { margin: 0; padding: 0; }
+	.cl-paragraph {
+		line-height: 1.6;
+		margin: 0 0 0.75rem 0;
+	}
+	.cl-bullets {
+		margin: 0;
+		padding: 0;
+	}
 
-	.cl-list { margin-left: 1.25rem; line-height: 1.6; }
+	.cl-list {
+		margin-left: 1.25rem;
+		line-height: 1.6;
+	}
 
 	.print-button {
 		position: fixed;
@@ -147,7 +161,7 @@ Santiago Toquica Yanguas`,
 		border: none;
 		font-size: 24px;
 		cursor: pointer;
-		box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 		transition: all 0.3s ease;
 		z-index: 1000;
 		display: flex;
@@ -155,12 +169,21 @@ Santiago Toquica Yanguas`,
 		justify-content: center;
 	}
 
-	.print-button:hover { background-color: var(--primary-dark); transform: translateY(-2px); }
-	.print-button:active { transform: translateY(0); }
+	.print-button:hover {
+		background-color: var(--primary-dark);
+		transform: translateY(-2px);
+	}
+	.print-button:active {
+		transform: translateY(0);
+	}
 
 	@media (max-width: 768px) {
-		.cl-content { padding: var(--spacing-6); }
-		.cl-container { padding-bottom: 200px; }
+		.cl-content {
+			padding: var(--spacing-6);
+		}
+		.cl-container {
+			padding-bottom: 200px;
+		}
 	}
 
 	@media print {
@@ -169,7 +192,9 @@ Santiago Toquica Yanguas`,
 			size: A4;
 		}
 
-		:global(body), .cl-container, .cl-content {
+		:global(body),
+		.cl-container,
+		.cl-content {
 			background-color: white !important;
 			color: black !important;
 			margin: 0;
@@ -196,11 +221,14 @@ Santiago Toquica Yanguas`,
 			color: black !important;
 		}
 
-		.cl-paragraph, .cl-list {
+		.cl-paragraph,
+		.cl-list {
 			color: black !important;
 		}
 
-		.print-button, .no-print, :global(.floating-nav) {
+		.print-button,
+		.no-print,
+		:global(.floating-nav) {
 			display: none !important;
 		}
 	}

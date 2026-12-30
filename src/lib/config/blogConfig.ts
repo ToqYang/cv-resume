@@ -35,8 +35,9 @@ interface BlogConfig {
 export const blogConfig: Record<string, BlogConfig> = {
 	EN: {
 		hero: {
-			title: "Blog",
-			description: "Technical articles and tutorials about programming, web development, and technology"
+			title: 'Blog',
+			description:
+				'Technical articles and tutorials about programming, web development, and technology'
 		},
 		filters: [
 			{
@@ -129,7 +130,8 @@ export const blogConfig: Record<string, BlogConfig> = {
 					source: 'Medium',
 					date: '2020',
 					category: 'Portfolio',
-					description: 'Our project helps people find a route to reduce the time spent on daily activities. Our team members are Daniel Ramirez and myself.'
+					description:
+						'Our project helps people find a route to reduce the time spent on daily activities. Our team members are Daniel Ramirez and myself.'
 				},
 				{
 					title: 'React Best Practices',
@@ -142,15 +144,15 @@ export const blogConfig: Record<string, BlogConfig> = {
 			]
 		},
 		buttons: {
-			readMore: "Read More",
-			viewAll: "View All Articles",
-			readArticle: "Read Article →"
+			readMore: 'Read More',
+			viewAll: 'View All Articles',
+			readArticle: 'Read Article →'
 		}
 	},
 	ES: {
 		hero: {
-			title: "Blog",
-			description: "Artículos técnicos y tutoriales sobre programación, desarrollo web y tecnología"
+			title: 'Blog',
+			description: 'Artículos técnicos y tutoriales sobre programación, desarrollo web y tecnología'
 		},
 		filters: [
 			{
@@ -243,7 +245,8 @@ export const blogConfig: Record<string, BlogConfig> = {
 					source: 'Medium',
 					date: '2020',
 					category: 'Portafolio',
-					description: 'Nuestro proyecto ayuda a las personas a encontrar una ruta para reducir el tiempo dedicado a las actividades diarias. Nuestros miembros del equipo son Daniel Ramirez y yo.'
+					description:
+						'Nuestro proyecto ayuda a las personas a encontrar una ruta para reducir el tiempo dedicado a las actividades diarias. Nuestros miembros del equipo son Daniel Ramirez y yo.'
 				},
 				{
 					title: 'Mejores Prácticas en React',
@@ -256,9 +259,9 @@ export const blogConfig: Record<string, BlogConfig> = {
 			]
 		},
 		buttons: {
-			readMore: "Leer Más",
-			viewAll: "Ver Todos los Artículos",
-			readArticle: "Leer Artículo →"
+			readMore: 'Leer Más',
+			viewAll: 'Ver Todos los Artículos',
+			readArticle: 'Leer Artículo →'
 		}
 	}
 };
@@ -266,4 +269,4 @@ export const blogConfig: Record<string, BlogConfig> = {
 // Helper function to get config for specific language
 export const getBlogConfig = (language = 'EN') => {
 	return blogConfig[language] || blogConfig['EN'];
-}; 
+};

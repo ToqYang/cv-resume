@@ -41,7 +41,9 @@ function preference(key, load, serialize) {
 		subscribe(subscriber) {
 			subscribers.add(subscriber);
 			subscriber(value);
-			return () => { subscribers.delete(subscriber); };
+			return () => {
+				subscribers.delete(subscriber);
+			};
 		},
 		/** @param {T} next */
 		set(next) {
@@ -66,10 +68,8 @@ function loadLanguage() {
 	return read('workbench-preview-language') === 'es' ? 'ES' : 'EN';
 }
 
-export const languagePreference = preference(
-	'workbench-preview-language',
-	loadLanguage,
-	(value) => value.toLowerCase()
+export const languagePreference = preference('workbench-preview-language', loadLanguage, (value) =>
+	value.toLowerCase()
 );
 
 export const darkModePreference = preference(

@@ -66,9 +66,11 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 			linkedin: 'https://www.linkedin.com/in/toqyang/',
 			github: 'https://github.com/ToqYang'
 		},
-		summary: 'Full-Stack & Mobile Developer with 5+ years of experience leveraging AI-powered tools (Cursor, GitHub Copilot, AWS Bedrock) to build digital products that increase user adoption by 98%, reduce process times by 96.5%, and drive measurable business growth. Skilled in handling SQL/NoSQL databases and cloud services, combining user insight with AI-augmented development to enable faster delivery, smarter collaboration, and impactful results through modern technologies and workflows.',
-		skills: 'AI/ML Development (RAG, MCP, LangChain, OpenAI API, AWS Bedrock), AI Tools (Cursor, GitHub Copilot, Tabnine), Ruby on Rails/Python (secure API development), React JS/React Native (responsive UIs), AWS S3/DynamoDB/API Gateway (scalable cloud architectures), Docker/Terraform (containerized deployments & IaC), RSpec (test coverage >85%), Figma/Adobe XD (user-centered design), Agile/Scrum/Shape Up/Kanban (on-time delivery of 15+ partner integrations).',
-			experience: [
+		summary:
+			'Full-Stack & Mobile Developer with 5+ years of experience leveraging AI-powered tools (Cursor, GitHub Copilot, AWS Bedrock) to build digital products that increase user adoption by 98%, reduce process times by 96.5%, and drive measurable business growth. Skilled in handling SQL/NoSQL databases and cloud services, combining user insight with AI-augmented development to enable faster delivery, smarter collaboration, and impactful results through modern technologies and workflows.',
+		skills:
+			'AI/ML Development (RAG, MCP, LangChain, OpenAI API, AWS Bedrock), AI Tools (Cursor, GitHub Copilot, Tabnine), Ruby on Rails/Python (secure API development), React JS/React Native (responsive UIs), AWS S3/DynamoDB/API Gateway (scalable cloud architectures), Docker/Terraform (containerized deployments & IaC), RSpec (test coverage >85%), Figma/Adobe XD (user-centered design), Agile/Scrum/Shape Up/Kanban (on-time delivery of 15+ partner integrations).',
+		experience: [
 			ansiraExperience.EN,
 			{
 				title: 'Full Stack Mobile Developer',
@@ -138,25 +140,29 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 		projects: [
 			{
 				name: 'AirBnB clone',
-				description: 'A full-stack web application that replicates the core functionality of Airbnb, including user authentication, property listings, booking system, and payment integration.',
+				description:
+					'A full-stack web application that replicates the core functionality of Airbnb, including user authentication, property listings, booking system, and payment integration.',
 				technologies: ['React', 'Ruby on Rails', 'PostgreSQL'],
 				link: 'https://github.com/ToqYang/AirBnB_clone_v4'
 			},
 			{
 				name: 'Printf',
-				description: 'Implementation of the printf function in C, handling various format specifiers and data types with proper memory management.',
+				description:
+					'Implementation of the printf function in C, handling various format specifiers and data types with proper memory management.',
 				technologies: ['C', 'Memory Management'],
 				link: 'https://github.com/ToqYang/printf'
 			},
 			{
 				name: 'Simple shell',
-				description: 'A command-line shell implementation in C that supports basic shell commands, environment variables, and process management.',
+				description:
+					'A command-line shell implementation in C that supports basic shell commands, environment variables, and process management.',
 				technologies: ['C', 'Shell Scripting'],
 				link: 'https://github.com/ToqYang/simple_shell'
 			},
 			{
 				name: 'Simpletron Machine',
-				description: 'A virtual machine simulator that executes Simpletron Machine Language (SML) instructions, demonstrating computer architecture concepts.',
+				description:
+					'A virtual machine simulator that executes Simpletron Machine Language (SML) instructions, demonstrating computer architecture concepts.',
 				technologies: ['C', 'Computer Architecture'],
 				link: 'https://github.com/ToqYang/Programming-C_CPP-DeitelbBook/tree/main/11-file-processing/simpletron-machine'
 			}
@@ -173,8 +179,10 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 			linkedin: 'https://www.linkedin.com/in/toqyang/',
 			github: 'https://github.com/ToqYang'
 		},
-		summary: 'Desarrollador Full-Stack y Móvil con más de 5 años de experiencia que aprovecha herramientas potenciadas por IA (Cursor, GitHub Copilot, AWS Bedrock) para crear productos digitales que aumentan la adopción de usuarios en un 98%, reducen los tiempos de proceso en un 96.5% y generan un crecimiento empresarial medible. Experto en el manejo de bases de datos SQL/NoSQL y servicios en la nube, combinando la comprensión del usuario con el desarrollo aumentado por IA para permitir entregas más rápidas, colaboración más inteligente y resultados impactantes a través de tecnologías y flujos de trabajo modernos.',
-		skills: 'Desarrollo con IA/ML (RAG, MCP, LangChain, OpenAI API, AWS Bedrock), Herramientas de IA (Cursor, GitHub Copilot, Tabnine), Ruby on Rails/Python (desarrollo de APIs seguras), React JS/React Native (interfaces de usuario responsivas), AWS S3/DynamoDB/API Gateway (arquitecturas en la nube escalables), Docker/Terraform (despliegues en contenedores e IaC), RSpec (cobertura de pruebas >85%), Figma/Adobe XD (diseño centrado en el usuario), Agile/Scrum/Shape Up/Kanban (entrega puntual de más de 15 integraciones con socios).',
+		summary:
+			'Desarrollador Full-Stack y Móvil con más de 5 años de experiencia que aprovecha herramientas potenciadas por IA (Cursor, GitHub Copilot, AWS Bedrock) para crear productos digitales que aumentan la adopción de usuarios en un 98%, reducen los tiempos de proceso en un 96.5% y generan un crecimiento empresarial medible. Experto en el manejo de bases de datos SQL/NoSQL y servicios en la nube, combinando la comprensión del usuario con el desarrollo aumentado por IA para permitir entregas más rápidas, colaboración más inteligente y resultados impactantes a través de tecnologías y flujos de trabajo modernos.',
+		skills:
+			'Desarrollo con IA/ML (RAG, MCP, LangChain, OpenAI API, AWS Bedrock), Herramientas de IA (Cursor, GitHub Copilot, Tabnine), Ruby on Rails/Python (desarrollo de APIs seguras), React JS/React Native (interfaces de usuario responsivas), AWS S3/DynamoDB/API Gateway (arquitecturas en la nube escalables), Docker/Terraform (despliegues en contenedores e IaC), RSpec (cobertura de pruebas >85%), Figma/Adobe XD (diseño centrado en el usuario), Agile/Scrum/Shape Up/Kanban (entrega puntual de más de 15 integraciones con socios).',
 		experience: [
 			ansiraExperience.ES,
 			{
@@ -245,25 +253,29 @@ const cvDataByLanguage: Record<'EN' | 'ES', CVData> = {
 		projects: [
 			{
 				name: 'Clon de AirBnB',
-				description: 'Una aplicación web full-stack que replica la funcionalidad principal de Airbnb, incluyendo autenticación de usuarios, listados de propiedades, sistema de reservas e integración de pagos.',
+				description:
+					'Una aplicación web full-stack que replica la funcionalidad principal de Airbnb, incluyendo autenticación de usuarios, listados de propiedades, sistema de reservas e integración de pagos.',
 				technologies: ['Python', 'Flask', 'SQLAlchemy', 'MySQL', 'HTML/CSS', 'JavaScript'],
 				link: 'https://github.com/ToqYang/AirBnB_clone_v4'
 			},
 			{
 				name: 'Printf',
-				description: 'Implementación de la función printf en C, manejando varios especificadores de formato y tipos de datos con una gestión de memoria adecuada.',
+				description:
+					'Implementación de la función printf en C, manejando varios especificadores de formato y tipos de datos con una gestión de memoria adecuada.',
 				technologies: ['C', 'Gestión de Memoria'],
 				link: 'https://github.com/ToqYang/printf'
 			},
 			{
 				name: 'Simple shell',
-				description: 'Una implementación de un shell de línea de comandos en C que soporta comandos básicos de shell, variables de entorno y gestión de procesos.',
+				description:
+					'Una implementación de un shell de línea de comandos en C que soporta comandos básicos de shell, variables de entorno y gestión de procesos.',
 				technologies: ['C', 'Shell Scripting'],
 				link: 'https://github.com/ToqYang/simple_shell'
 			},
 			{
 				name: 'Máquina Simpletron',
-				description: 'Un simulador de máquina virtual que ejecuta instrucciones del Lenguaje de Máquina Simpletron (SML), demostrando conceptos de arquitectura de computadoras.',
+				description:
+					'Un simulador de máquina virtual que ejecuta instrucciones del Lenguaje de Máquina Simpletron (SML), demostrando conceptos de arquitectura de computadoras.',
 				technologies: ['C', 'Arquitectura de Computadoras'],
 				link: 'https://github.com/ToqYang/Programming-C_CPP-DeitelbBook/tree/main/11-file-processing/simpletron-machine'
 			}
@@ -287,84 +299,84 @@ export const updateCVDataForLanguage = (language: 'EN' | 'ES', data: Partial<CVD
 
 // Helper functions to update CV data
 export const updatePersonalInfo = (personalInfo: Partial<PersonalInfo>) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		personal: { ...data.personal, ...personalInfo }
 	}));
 };
 
 export const updateSummary = (summary: string) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		summary
 	}));
 };
 
 export const updateSkills = (skills: string) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		skills
 	}));
 };
 
 export const addExperience = (experience: Experience) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		experience: [...data.experience, experience]
 	}));
 };
 
 export const updateExperience = (index: number, experience: Experience) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
-		experience: data.experience.map((exp, i) => i === index ? experience : exp)
+		experience: data.experience.map((exp, i) => (i === index ? experience : exp))
 	}));
 };
 
 export const removeExperience = (index: number) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		experience: data.experience.filter((_, i) => i !== index)
 	}));
 };
 
 export const addEducation = (education: Education) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		education: [...data.education, education]
 	}));
 };
 
 export const updateEducation = (index: number, education: Education) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
-		education: data.education.map((edu, i) => i === index ? education : edu)
+		education: data.education.map((edu, i) => (i === index ? education : edu))
 	}));
 };
 
 export const removeEducation = (index: number) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		education: data.education.filter((_, i) => i !== index)
 	}));
 };
 
 export const addProject = (project: Project) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		projects: [...data.projects, project]
 	}));
 };
 
 export const updateProject = (index: number, project: Project) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
-		projects: data.projects.map((proj, i) => i === index ? project : proj)
+		projects: data.projects.map((proj, i) => (i === index ? project : proj))
 	}));
 };
 
 export const removeProject = (index: number) => {
-	cvData.update(data => ({
+	cvData.update((data) => ({
 		...data,
 		projects: data.projects.filter((_, i) => i !== index)
 	}));

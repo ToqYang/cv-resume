@@ -1,23 +1,22 @@
 <script lang="ts">
-	import { designSystem } from '$lib/stores/designSystem';
 	import { currentLanguage, setLanguage, type Language } from '$lib/stores/translations';
-	
+
 	let isOpen = false;
-	
+
 	const languages = [
 		{ code: 'EN', name: 'English', flag: '🇺🇸' },
 		{ code: 'ES', name: 'Español', flag: '🇪🇸' }
 	];
-	
+
 	function toggleLanguageMenu() {
 		isOpen = !isOpen;
 	}
-	
+
 	function selectLanguage(lang: { code: string; name: string; flag: string }) {
 		setLanguage(lang.code as Language);
 		isOpen = false;
 	}
-	
+
 	function handleClickOutside(event: MouseEvent) {
 		if (!(event.target as Element).closest('.language-button')) {
 			isOpen = false;
@@ -28,8 +27,8 @@
 <svelte:window on:click={handleClickOutside} />
 
 <div class="language-button">
-	<button 
-		class="language-toggle" 
+	<button
+		class="language-toggle"
 		on:click={toggleLanguageMenu}
 		aria-label="Select language"
 		aria-expanded={isOpen}
@@ -37,18 +36,18 @@
 		type="button"
 	>
 		<span class="current-flag">
-			{languages.find(lang => lang.code === $currentLanguage)?.flag || '🌐'}
+			{languages.find((lang) => lang.code === $currentLanguage)?.flag || '🌐'}
 		</span>
 		<span class="current-lang">{$currentLanguage}</span>
 		<span class="arrow" class:rotated={isOpen} aria-hidden="true">▼</span>
 	</button>
-	
+
 	{#if isOpen}
 		<ul class="language-dropdown" role="menu" aria-label="Language options">
-			{#each languages as language}
+			{#each languages as language (language.code)}
 				<li role="none">
-					<button 
-						class="language-option" 
+					<button
+						class="language-option"
 						class:active={language.code === $currentLanguage}
 						on:click={() => selectLanguage(language)}
 						role="menuitem"
@@ -72,7 +71,13 @@
 		top: 76px;
 		right: 20px;
 		z-index: 1001;
-		font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+		font-family:
+			'Inter',
+			-apple-system,
+			BlinkMacSystemFont,
+			'Segoe UI',
+			Roboto,
+			sans-serif;
 	}
 
 	.language-toggle {
@@ -274,4 +279,4 @@
 			display: none;
 		}
 	}
-</style> 
+</style>

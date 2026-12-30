@@ -31,7 +31,3 @@ export const siteScreens = sitePages.flatMap<DesignScreen>((page) =>
 export function findScreen(id: string) {
 	return siteScreens.find((screen) => screen.id === id);
 }
-
-export function siteHref(route: SitePage, base: string) {
-	return route === 'home' ? `${base}/` : `${base}/${route}`;
-}

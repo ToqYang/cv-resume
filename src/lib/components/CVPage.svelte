@@ -67,9 +67,11 @@
 			</div>
 			<div class="header-contact">
 				<div class="contact-info">
-					{#each config.personal.contactInfo as contact}
+					{#each config.personal.contactInfo as contact (contact.link)}
 						<div class="contact-item">
-							{contact.icon} <a href={contact.link} target="_blank" rel="noopener">{contact.text}</a>
+							{contact.icon}
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- External contact link. -->
+							<a href={contact.link} target="_blank" rel="noopener">{contact.text}</a>
 						</div>
 					{/each}
 				</div>
@@ -79,7 +81,7 @@
 		<!-- Skills -->
 		<section class="cv-section">
 			<h3 class="section-title">{config.sections.skills.title}</h3>
-			{#each config.sections.skills.content.split('\n') as group}
+			{#each config.sections.skills.content.split('\n') as group, index (index)}
 				{@const separator = group.indexOf(':')}
 				<p class="skills-text">
 					{#if separator >= 0}
@@ -100,88 +102,95 @@
 		<!-- Professional Experience -->
 		<section class="cv-section">
 			<h3 class="section-title">{config.sections.experience.title}</h3>
-			{#each config.sections.experience.items as job}
-			<div class="experience-item">
-				<div class="job-header">
-					<div class="job-info">
-						<h4 class="job-title">{job.title}</h4>
-						<div class="company-name">{job.company}</div>
+			{#each config.sections.experience.items as job (job.company)}
+				<div class="experience-item">
+					<div class="job-header">
+						<div class="job-info">
+							<h4 class="job-title">{job.title}</h4>
+							<div class="company-name">{job.company}</div>
+						</div>
+						<div class="job-meta">
+							<div class="job-period">{job.period}</div>
+							<div class="job-location">{job.location}</div>
+						</div>
 					</div>
-					<div class="job-meta">
-						<div class="job-period">{job.period}</div>
-						<div class="job-location">{job.location}</div>
-					</div>
+					{#if 'description' in job && job.description}
+						<p class="summary-text">{job.description}</p>
+					{/if}
+					{#if job.achievements}
+						<ul class="achievements-list">
+							{#each job.achievements as achievement, index (index)}
+								<li>{achievement}</li>
+							{/each}
+						</ul>
+					{/if}
 				</div>
-				{#if 'description' in job && job.description}
-				<p class="summary-text">{job.description}</p>
-				{/if}
-				{#if job.achievements}
-				<ul class="achievements-list">
-					{#each job.achievements as achievement}
-					<li>{achievement}</li>
-					{/each}
-				</ul>
-				{/if}
-			</div>
 			{/each}
 		</section>
 
 		<!-- Projects -->
 		<section class="cv-section">
 			<h3 class="section-title">{config.sections.projects.title}</h3>
-			{#each config.sections.projects.items as project}
-			<div class="project-item">
-				<div class="project-block">
-					<a href="{project.link}" target="_blank" rel="noopener">{project.name}</a>
-					<span class="project-description"> – {project.description}</span>
+			{#each config.sections.projects.items as project (project.link)}
+				<div class="project-item">
+					<div class="project-block">
+						<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- External portfolio link. -->
+						<a href={project.link} target="_blank" rel="noopener">{project.name}</a>
+						<span class="project-description"> – {project.description}</span>
+					</div>
 				</div>
-			</div>
 			{/each}
 		</section>
 
 		<!-- Education -->
 		<section class="cv-section">
 			<h3 class="section-title">{config.sections.education.title}</h3>
-			{#each config.sections.education.items as education}
-			<div class="education-item">
-				<div class="education-header">
-					<div class="education-info">
-						<h4 class="education-title">{education.title}</h4>
-						<div class="institution-name">{education.institution}</div>
-					</div>
-					<div class="education-meta">
-						<div class="education-period">{education.period}</div>
+			{#each config.sections.education.items as education (education.title)}
+				<div class="education-item">
+					<div class="education-header">
+						<div class="education-info">
+							<h4 class="education-title">{education.title}</h4>
+							<div class="institution-name">{education.institution}</div>
+						</div>
+						<div class="education-meta">
+							<div class="education-period">{education.period}</div>
+						</div>
 					</div>
 				</div>
-			</div>
 			{/each}
 		</section>
 
 		<!-- Training -->
 		<section class="cv-section">
 			<h3 class="section-title">{config.sections.training.title}</h3>
-			{#each config.sections.training.items as training}
-			<div class="training-item">
-				<div class="training-line">
-					{#if training.link}
-						<a href="{training.link}" target="_blank" rel="noopener">{training.name}</a>
-					{:else}
-						{training.name}
-					{/if}
-					<span class="training-institution"> - {training.institution}</span>
+			{#each config.sections.training.items as training (training.name)}
+				<div class="training-item">
+					<div class="training-line">
+						{#if training.link}
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- External portfolio link. -->
+							<a href={training.link} target="_blank" rel="noopener">{training.name}</a>
+						{:else}
+							{training.name}
+						{/if}
+						<span class="training-institution"> - {training.institution}</span>
+					</div>
 				</div>
-			</div>
 			{/each}
 		</section>
 	</div>
 
 	<!-- Print Button -->
-	<button type="button" class="print-button no-print" on:click={handlePrintCV} aria-label={config.buttons.printTooltip} title={config.buttons.printTooltip}>
+	<button
+		type="button"
+		class="print-button no-print"
+		on:click={handlePrintCV}
+		aria-label={config.buttons.printTooltip}
+		title={config.buttons.printTooltip}
+	>
 		<span aria-hidden="true">🖨️</span>
 	</button>
 
 	<!-- Bottom Navigation -->
-
 </div>
 
 <style>
@@ -322,7 +331,8 @@
 	}
 
 	/* Reduced line height for all text */
-	.skills-text, .summary-text {
+	.skills-text,
+	.summary-text {
 		line-height: 1.4;
 		color: var(--text-primary);
 		margin-bottom: 0;
@@ -405,7 +415,8 @@
 	}
 
 	/* Education and Training Styles */
-	.education-item, .training-item {
+	.education-item,
+	.training-item {
 		margin-bottom: var(--spacing-2);
 	}
 
@@ -445,7 +456,8 @@
 		margin-bottom: 0;
 	}
 
-	.institution-name, .training-institution {
+	.institution-name,
+	.training-institution {
 		font-weight: 500;
 		color: var(--text-secondary);
 		font-size: 0.85rem;
@@ -469,10 +481,9 @@
 			size: A4;
 		}
 
-		*
-{
-    box-sizing: border-box;
-}
+		* {
+			box-sizing: border-box;
+		}
 
 		.cv-container {
 			max-width: none;
@@ -486,7 +497,8 @@
 			display: none !important;
 		}
 
-		.cv-content, .print-content {
+		.cv-content,
+		.print-content {
 			box-shadow: none;
 			max-width: 100%;
 			padding: 0;
@@ -569,7 +581,8 @@
 			color: black !important;
 		}
 
-		.summary-text, .skills-text {
+		.summary-text,
+		.skills-text {
 			font-size: 0.7rem;
 			line-height: 1.4;
 			margin-bottom: 0.15rem;
@@ -647,7 +660,8 @@
 		}
 
 		/* Education and Training print styles */
-		.education-item, .training-item {
+		.education-item,
+		.training-item {
 			margin-bottom: 0.1rem;
 			page-break-inside: avoid;
 		}
@@ -674,7 +688,8 @@
 			color: black !important;
 		}
 
-		.institution-name, .training-institution {
+		.institution-name,
+		.training-institution {
 			font-size: 0.65rem;
 			margin-bottom: 0.05rem;
 			line-height: 1.3;
